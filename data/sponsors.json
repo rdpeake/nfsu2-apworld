@@ -1,0 +1,407 @@
+{
+ "section": "0x34A19",
+ "stride": 16,
+ "count": 20,
+ "sponsors": [
+  {
+   "index": 0,
+   "name": "STREETGLOW",
+   "tier": 0,
+   "bank_reward_per_sponsor_race": 900,
+   "signing_bonus": 1275,
+   "required_average_reputation": 0,
+   "offers_categories": [
+    1,
+    1,
+    1
+   ],
+   "offers_category_names": [
+    "CIRCUIT",
+    "CIRCUIT",
+    "CIRCUIT"
+   ],
+   "budget": 3,
+   "hash": "0x167A374F"
+  },
+  {
+   "index": 1,
+   "name": "EUROLITE",
+   "tier": 0,
+   "bank_reward_per_sponsor_race": 875,
+   "signing_bonus": 1325,
+   "required_average_reputation": 75,
+   "offers_categories": [
+    2,
+    2,
+    2
+   ],
+   "offers_category_names": [
+    "DRIFT",
+    "DRIFT",
+    "DRIFT"
+   ],
+   "budget": 3,
+   "hash": "0x8D5F9D88"
+  },
+  {
+   "index": 2,
+   "name": "EDELBROCK",
+   "tier": 0,
+   "bank_reward_per_sponsor_race": 875,
+   "signing_bonus": 1375,
+   "required_average_reputation": 150,
+   "offers_categories": [
+    3,
+    3,
+    3
+   ],
+   "offers_category_names": [
+    "DRAG",
+    "DRAG",
+    "DRAG"
+   ],
+   "budget": 3,
+   "hash": "0x988F810A"
+  },
+  {
+   "index": 3,
+   "name": "TOYO",
+   "tier": 0,
+   "bank_reward_per_sponsor_race": 850,
+   "signing_bonus": 1450,
+   "required_average_reputation": 200,
+   "offers_categories": [
+    1,
+    4,
+    5
+   ],
+   "offers_category_names": [
+    "CIRCUIT",
+    "SPRINT",
+    "STREETX"
+   ],
+   "budget": 3,
+   "hash": "0x001D532A"
+  },
+  {
+   "index": 4,
+   "name": "YOKOHAMA",
+   "tier": 0,
+   "bank_reward_per_sponsor_race": 825,
+   "signing_bonus": 1500,
+   "required_average_reputation": 250,
+   "offers_categories": [
+    2,
+    3,
+    5
+   ],
+   "offers_category_names": [
+    "DRIFT",
+    "DRAG",
+    "STREETX"
+   ],
+   "budget": 3,
+   "hash": "0x245061B8"
+  },
+  {
+   "index": 5,
+   "name": "BRIDE",
+   "tier": 1,
+   "bank_reward_per_sponsor_race": 1150,
+   "signing_bonus": 1775,
+   "required_average_reputation": 0,
+   "offers_categories": [
+    1,
+    4,
+    3
+   ],
+   "offers_category_names": [
+    "CIRCUIT",
+    "SPRINT",
+    "DRAG"
+   ],
+   "budget": 3,
+   "hash": "0x02835F45"
+  },
+  {
+   "index": 6,
+   "name": "PIAA",
+   "tier": 1,
+   "bank_reward_per_sponsor_race": 1125,
+   "signing_bonus": 1875,
+   "required_average_reputation": 75,
+   "offers_categories": [
+    5,
+    1,
+    4
+   ],
+   "offers_category_names": [
+    "STREETX",
+    "CIRCUIT",
+    "SPRINT"
+   ],
+   "budget": 3,
+   "hash": "0x001B04FA"
+  },
+  {
+   "index": 7,
+   "name": "ALPINE",
+   "tier": 1,
+   "bank_reward_per_sponsor_race": 1100,
+   "signing_bonus": 1950,
+   "required_average_reputation": 150,
+   "offers_categories": [
+    5,
+    5,
+    5
+   ],
+   "offers_category_names": [
+    "STREETX",
+    "STREETX",
+    "STREETX"
+   ],
+   "budget": 3,
+   "hash": "0x50317998"
+  },
+  {
+   "index": 8,
+   "name": "OZ_WHEELS",
+   "tier": 1,
+   "bank_reward_per_sponsor_race": 1050,
+   "signing_bonus": 2200,
+   "required_average_reputation": 200,
+   "offers_categories": [
+    2,
+    2,
+    2
+   ],
+   "offers_category_names": [
+    "DRIFT",
+    "DRIFT",
+    "DRIFT"
+   ],
+   "budget": 3,
+   "hash": "0x5E8C69AF"
+  },
+  {
+   "index": 9,
+   "name": "NITROUS_EXPRESS",
+   "tier": 1,
+   "bank_reward_per_sponsor_race": 1000,
+   "signing_bonus": 2500,
+   "required_average_reputation": 250,
+   "offers_categories": [
+    3,
+    3,
+    3
+   ],
+   "offers_category_names": [
+    "DRAG",
+    "DRAG",
+    "DRAG"
+   ],
+   "budget": 3,
+   "hash": "0xD474AA5C"
+  },
+  {
+   "index": 10,
+   "name": "KENWOOD",
+   "tier": 2,
+   "bank_reward_per_sponsor_race": 2250,
+   "signing_bonus": 5200,
+   "required_average_reputation": 0,
+   "offers_categories": [
+    1,
+    4,
+    2
+   ],
+   "offers_category_names": [
+    "CIRCUIT",
+    "SPRINT",
+    "DRIFT"
+   ],
+   "budget": 3,
+   "hash": "0x47B671D6"
+  },
+  {
+   "index": 11,
+   "name": "SPARCO",
+   "tier": 2,
+   "bank_reward_per_sponsor_race": 2175,
+   "signing_bonus": 5700,
+   "required_average_reputation": 75,
+   "offers_categories": [
+    2,
+    3,
+    4
+   ],
+   "offers_category_names": [
+    "DRIFT",
+    "DRAG",
+    "SPRINT"
+   ],
+   "budget": 3,
+   "hash": "0x7A6EA227"
+  },
+  {
+   "index": 12,
+   "name": "NOS",
+   "tier": 2,
+   "bank_reward_per_sponsor_race": 2150,
+   "signing_bonus": 6000,
+   "required_average_reputation": 150,
+   "offers_categories": [
+    5,
+    5,
+    5
+   ],
+   "offers_category_names": [
+    "STREETX",
+    "STREETX",
+    "STREETX"
+   ],
+   "budget": 3,
+   "hash": "0x0000C9EF"
+  },
+  {
+   "index": 13,
+   "name": "ENKEI",
+   "tier": 2,
+   "bank_reward_per_sponsor_race": 2075,
+   "signing_bonus": 6500,
+   "required_average_reputation": 200,
+   "offers_categories": [
+    1,
+    1,
+    1
+   ],
+   "offers_category_names": [
+    "CIRCUIT",
+    "CIRCUIT",
+    "CIRCUIT"
+   ],
+   "budget": 3,
+   "hash": "0x02B77FEB"
+  },
+  {
+   "index": 14,
+   "name": "BREMBO",
+   "tier": 2,
+   "bank_reward_per_sponsor_race": 2000,
+   "signing_bonus": 7000,
+   "required_average_reputation": 250,
+   "offers_categories": [
+    3,
+    3,
+    3
+   ],
+   "offers_category_names": [
+    "DRAG",
+    "DRAG",
+    "DRAG"
+   ],
+   "budget": 3,
+   "hash": "0x52ED3C96"
+  },
+  {
+   "index": 15,
+   "name": "KONIG",
+   "tier": 3,
+   "bank_reward_per_sponsor_race": 3225,
+   "signing_bonus": 13000,
+   "required_average_reputation": 0,
+   "offers_categories": [
+    3,
+    4,
+    5
+   ],
+   "offers_category_names": [
+    "DRAG",
+    "SPRINT",
+    "STREETX"
+   ],
+   "budget": 3,
+   "hash": "0x0324AC97"
+  },
+  {
+   "index": 16,
+   "name": "BILSTEIN",
+   "tier": 3,
+   "bank_reward_per_sponsor_race": 3175,
+   "signing_bonus": 13400,
+   "required_average_reputation": 125,
+   "offers_categories": [
+    2,
+    3,
+    1
+   ],
+   "offers_category_names": [
+    "DRIFT",
+    "DRAG",
+    "CIRCUIT"
+   ],
+   "budget": 3,
+   "hash": "0x1F2D04B9"
+  },
+  {
+   "index": 17,
+   "name": "STILLEN",
+   "tier": 3,
+   "bank_reward_per_sponsor_race": 3100,
+   "signing_bonus": 14000,
+   "required_average_reputation": 200,
+   "offers_categories": [
+    2,
+    2,
+    2
+   ],
+   "offers_category_names": [
+    "DRIFT",
+    "DRIFT",
+    "DRIFT"
+   ],
+   "budget": 3,
+   "hash": "0xD225289A"
+  },
+  {
+   "index": 18,
+   "name": "NEUSPEED",
+   "tier": 3,
+   "bank_reward_per_sponsor_race": 3050,
+   "signing_bonus": 14500,
+   "required_average_reputation": 250,
+   "offers_categories": [
+    1,
+    1,
+    1
+   ],
+   "offers_category_names": [
+    "CIRCUIT",
+    "CIRCUIT",
+    "CIRCUIT"
+   ],
+   "budget": 3,
+   "hash": "0x135647D8"
+  },
+  {
+   "index": 19,
+   "name": "GREDDY",
+   "tier": 3,
+   "bank_reward_per_sponsor_race": 3000,
+   "signing_bonus": 15000,
+   "required_average_reputation": 275,
+   "offers_categories": [
+    5,
+    5,
+    5
+   ],
+   "offers_category_names": [
+    "STREETX",
+    "STREETX",
+    "STREETX"
+   ],
+   "budget": 3,
+   "hash": "0x5E96E1BE"
+  }
+ ]
+}

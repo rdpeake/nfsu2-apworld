@@ -1,0 +1,5370 @@
+{
+ "upgrades": {
+  "items": [
+   {
+    "id": 1,
+    "name": "PERF_ENGINE",
+    "kind": "performance",
+    "row": 0,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 6,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x0003000D",
+       "stage": 3,
+       "count": 13
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 3,
+       "type_name": "stage-url-wins-count",
+       "value": "0x00040007",
+       "stage": 4,
+       "count": 7
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "bin34A15 category 3 (EN)"
+    ]
+   },
+   {
+    "id": 2,
+    "name": "PERF_ECU",
+    "kind": "performance",
+    "row": 1,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 6,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00030004",
+       "stage": 3,
+       "count": 4
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x0004000E",
+       "stage": 4,
+       "count": 14
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "bin34A15 category 7 (EC)"
+    ]
+   },
+   {
+    "id": 3,
+    "name": "PERF_SUSPENSION",
+    "kind": "performance",
+    "row": 2,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 6,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00030012",
+       "stage": 3,
+       "count": 18
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x0004001A",
+       "stage": 4,
+       "count": 26
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "bin34A15 category 5 (SU)"
+    ]
+   },
+   {
+    "id": 4,
+    "name": "PERF_NITROUS",
+    "kind": "performance",
+    "row": 3,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 6,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00040001",
+       "stage": 4,
+       "count": 1
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0xD5B35B4F",
+       "shop": "IND_PERF_SHOP_1"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "bin34A15 category 2 (NO)"
+    ]
+   },
+   {
+    "id": 5,
+    "name": "PERF_TRANSMISSION",
+    "kind": "performance",
+    "row": 4,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 6,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00040006",
+       "stage": 4,
+       "count": 6
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0xD5B35B4F",
+       "shop": "IND_PERF_SHOP_1"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "bin34A15 category 1 (TR)"
+    ]
+   },
+   {
+    "id": 6,
+    "name": "PERF_WEIGHT_REDUCTION",
+    "kind": "performance",
+    "row": 5,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0xBF965DDC",
+       "shop": "UC_PERF_SHOP"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0xD5B35B50",
+       "shop": "IND_PERF_SHOP_2"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0xD5B35B4F",
+       "shop": "IND_PERF_SHOP_1"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "bin34A15 category 0 (WT)"
+    ]
+   },
+   {
+    "id": 7,
+    "name": "PERF_TIRES",
+    "kind": "performance",
+    "row": 6,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0xBF965DDC",
+       "shop": "UC_PERF_SHOP"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0xD5B35B50",
+       "shop": "IND_PERF_SHOP_2"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0xD5B35B4F",
+       "shop": "IND_PERF_SHOP_1"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "bin34A15 category 8 (TI)"
+    ]
+   },
+   {
+    "id": 8,
+    "name": "PERF_BRAKES",
+    "kind": "performance",
+    "row": 7,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0xBF965DDC",
+       "shop": "UC_PERF_SHOP"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0xD5B35B50",
+       "shop": "IND_PERF_SHOP_2"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0xD5B35B4F",
+       "shop": "IND_PERF_SHOP_1"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "bin34A15 category 6 (BR)"
+    ]
+   },
+   {
+    "id": 9,
+    "name": "PERF_TURBO",
+    "kind": "performance",
+    "row": 8,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 3,
+       "type_name": "stage-url-wins-count",
+       "value": "0x00020003",
+       "stage": 2,
+       "count": 3
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x0004000A",
+       "stage": 4,
+       "count": 10
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0xD5B35B4F",
+       "shop": "IND_PERF_SHOP_1"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "bin34A15 category 4 (TU)"
+    ]
+   },
+   {
+    "id": 10,
+    "name": "PERF_CATEGORY9",
+    "kind": "performance",
+    "row": 9,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 6,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 6,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 6,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "bin34A15 category 9 (-)"
+    ]
+   },
+   {
+    "id": 11,
+    "name": "HOOD",
+    "kind": "cosmetic",
+    "row": 10,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 50,
+      "price": 250,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0xAF106D9E",
+       "shop": "UC_BODYSHOP"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 100,
+      "price": 500,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00020003",
+       "stage": 2,
+       "count": 3
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 200,
+      "price": 1000,
+      "level_exists": true,
+      "condition": {
+       "type": 4,
+       "type_name": "stage-sponsor-wins-count",
+       "value": "0x00030001",
+       "stage": 3,
+       "count": 1
+      }
+     }
+    ],
+    "unique_visual_points": 400,
+    "car_slots": [
+     9
+    ],
+    "car_slot_names": [
+     "HOOD"
+    ],
+    "named_by": [
+     "slot 9 HOOD"
+    ]
+   },
+   {
+    "id": 12,
+    "name": "SPOILER",
+    "kind": "cosmetic",
+    "row": 11,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 50,
+      "price": 200,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0xAF106D9E",
+       "shop": "UC_BODYSHOP"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 100,
+      "price": 400,
+      "level_exists": true,
+      "condition": {
+       "type": 3,
+       "type_name": "stage-url-wins-count",
+       "value": "0x00030005",
+       "stage": 3,
+       "count": 5
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 200,
+      "price": 600,
+      "level_exists": true,
+      "condition": {
+       "type": 4,
+       "type_name": "stage-sponsor-wins-count",
+       "value": "0x00040003",
+       "stage": 4,
+       "count": 3
+      }
+     }
+    ],
+    "unique_visual_points": 400,
+    "car_slots": [
+     12
+    ],
+    "car_slot_names": [
+     "SPOILER"
+    ],
+    "named_by": [
+     "slot 12 SPOILER"
+    ]
+   },
+   {
+    "id": 13,
+    "name": "RIM",
+    "kind": "cosmetic",
+    "row": 12,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 75,
+      "price": 400,
+      "level_exists": true,
+      "condition": {
+       "type": 6,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 150,
+      "price": 800,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00030008",
+       "stage": 3,
+       "count": 8
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 200,
+      "price": 1000,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00040018",
+       "stage": 4,
+       "count": 24
+      }
+     }
+    ],
+    "unique_visual_points": 400,
+    "car_slots": [
+     29,
+     30
+    ],
+    "car_slot_names": [
+     "FRONT_WHEEL",
+     "REAR_WHEEL"
+    ],
+    "named_by": [
+     "slot 29 FRONT_WHEEL",
+     "slot 30 REAR_WHEEL"
+    ]
+   },
+   {
+    "id": 14,
+    "name": "TAILLIGHT",
+    "kind": "cosmetic",
+    "row": 13,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 50,
+      "price": 150,
+      "level_exists": true,
+      "condition": {
+       "type": 6,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 100,
+      "price": 250,
+      "level_exists": true,
+      "condition": {
+       "type": 3,
+       "type_name": "stage-url-wins-count",
+       "value": "0x00030003",
+       "stage": 3,
+       "count": 3
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 150,
+      "price": 350,
+      "level_exists": true,
+      "condition": {
+       "type": 3,
+       "type_name": "stage-url-wins-count",
+       "value": "0x00040003",
+       "stage": 4,
+       "count": 3
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [
+     15
+    ],
+    "car_slot_names": [
+     "BRAKELIGHT"
+    ],
+    "named_by": [
+     "slot 15 BRAKELIGHT"
+    ]
+   },
+   {
+    "id": 15,
+    "name": "HEADLIGHT",
+    "kind": "cosmetic",
+    "row": 14,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 50,
+      "price": 100,
+      "level_exists": true,
+      "condition": {
+       "type": 6,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 100,
+      "price": 200,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00030005",
+       "stage": 3,
+       "count": 5
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 150,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 4,
+       "type_name": "stage-sponsor-wins-count",
+       "value": "0x00040001",
+       "stage": 4,
+       "count": 1
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [
+     14
+    ],
+    "car_slot_names": [
+     "HEADLIGHT"
+    ],
+    "named_by": [
+     "slot 14 HEADLIGHT"
+    ]
+   },
+   {
+    "id": 16,
+    "name": "SIDE_SKIRT",
+    "kind": "cosmetic",
+    "row": 15,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 60,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 6,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 120,
+      "price": 450,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0xB88BD8C1",
+       "shop": "SH_BODYSHOP"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 250,
+      "price": 600,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x3785AF31",
+       "shop": "IND_BODYSHOP_1"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [
+     11
+    ],
+    "car_slot_names": [
+     "SKIRT"
+    ],
+    "named_by": [
+     "slot 11 SKIRT"
+    ]
+   },
+   {
+    "id": 17,
+    "name": "REAR_BUMPER",
+    "kind": "cosmetic",
+    "row": 16,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 60,
+      "price": 400,
+      "level_exists": true,
+      "condition": {
+       "type": 6,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 120,
+      "price": 800,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0xB88BD8C1",
+       "shop": "SH_BODYSHOP"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 250,
+      "price": 1200,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x3785AF31",
+       "shop": "IND_BODYSHOP_1"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [
+     2
+    ],
+    "car_slot_names": [
+     "REAR_BUMPER"
+    ],
+    "named_by": [
+     "slot 2 REAR_BUMPER"
+    ]
+   },
+   {
+    "id": 18,
+    "name": "FRONT_BUMPER",
+    "kind": "cosmetic",
+    "row": 17,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 60,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 6,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 120,
+      "price": 750,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0xB88BD8C1",
+       "shop": "SH_BODYSHOP"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 250,
+      "price": 1000,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x3785AF31",
+       "shop": "IND_BODYSHOP_1"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [
+     1
+    ],
+    "car_slot_names": [
+     "FRONT_BUMPER"
+    ],
+    "named_by": [
+     "slot 1 FRONT_BUMPER"
+    ]
+   },
+   {
+    "id": 19,
+    "name": "MIRROR",
+    "kind": "cosmetic",
+    "row": 18,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 40,
+      "price": 100,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00020004",
+       "stage": 2,
+       "count": 4
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 80,
+      "price": 200,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x0003000A",
+       "stage": 3,
+       "count": 10
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 120,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x0004000C",
+       "stage": 4,
+       "count": 12
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [
+     3,
+     4,
+     32
+    ],
+    "car_slot_names": [
+     "LEFT_SIDE_MIRROR",
+     "RIGHT_SIDE_MIRROR",
+     "WING_MIRROR"
+    ],
+    "named_by": [
+     "slot 3 LEFT_SIDE_MIRROR",
+     "slot 4 RIGHT_SIDE_MIRROR",
+     "slot 32 WING_MIRROR"
+    ]
+   },
+   {
+    "id": 20,
+    "name": "ROOF_SCOOP",
+    "kind": "cosmetic",
+    "row": 19,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 50,
+      "price": 100,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x0002000A",
+       "stage": 2,
+       "count": 10
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 100,
+      "price": 250,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00030010",
+       "stage": 3,
+       "count": 16
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 150,
+      "price": 500,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00040016",
+       "stage": 4,
+       "count": 22
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [
+     7
+    ],
+    "car_slot_names": [
+     "ROOF"
+    ],
+    "named_by": [
+     "slot 7 ROOF"
+    ]
+   },
+   {
+    "id": 21,
+    "name": "EXHAUST",
+    "kind": "cosmetic",
+    "row": 20,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 40,
+      "price": 100,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00010004",
+       "stage": 1,
+       "count": 4
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 80,
+      "price": 200,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00040002",
+       "stage": 4,
+       "count": 2
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 120,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00040014",
+       "stage": 4,
+       "count": 20
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [
+     16
+    ],
+    "car_slot_names": [
+     "EXHAUST"
+    ],
+    "named_by": [
+     "slot 16 EXHAUST"
+    ]
+   },
+   {
+    "id": 22,
+    "name": "WIDE_BODY",
+    "kind": "cosmetic",
+    "row": 21,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     }
+    ],
+    "unique_visual_points": 1000,
+    "car_slots": [
+     6
+    ],
+    "car_slot_names": [
+     "WIDE_BODY"
+    ],
+    "named_by": [
+     "slot 6 WIDE_BODY"
+    ]
+   },
+   {
+    "id": 23,
+    "name": "CUSTOM_HUD",
+    "kind": "cosmetic",
+    "row": 22,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 100,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 6,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 100,
+      "price": 500,
+      "level_exists": true,
+      "condition": {
+       "type": 3,
+       "type_name": "stage-url-wins-count",
+       "value": "0x00030001",
+       "stage": 3,
+       "count": 1
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 100,
+      "price": 1200,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00050004",
+       "stage": 5,
+       "count": 4
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [
+     163,
+     164,
+     165,
+     166
+    ],
+    "car_slot_names": [
+     "CUSTOM_HUD",
+     "HUD_BACKING_COLOUR",
+     "HUD_NEEDLE_COLOUR",
+     "HUD_CHARACTER_COLOUR"
+    ],
+    "named_by": [
+     "slot 163 CUSTOM_HUD",
+     "slot 164 HUD_BACKING_COLOUR",
+     "slot 165 HUD_NEEDLE_COLOUR",
+     "slot 166 HUD_CHARACTER_COLOUR"
+    ]
+   },
+   {
+    "id": 24,
+    "name": "HEADLIGHT_BULB",
+    "kind": "cosmetic",
+    "row": 23,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 20,
+      "price": 200,
+      "level_exists": true,
+      "condition": {
+       "type": 6,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 40,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00030003",
+       "stage": 3,
+       "count": 3
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 60,
+      "price": 550,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00040013",
+       "stage": 4,
+       "count": 19
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [
+     159
+    ],
+    "car_slot_names": [
+     "HEADLIGHT_BULB"
+    ],
+    "named_by": [
+     "slot 159 HEADLIGHT_BULB"
+    ]
+   },
+   {
+    "id": 25,
+    "name": "NEON_UNDERBODY",
+    "kind": "cosmetic",
+    "row": 24,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 50,
+      "price": 200,
+      "level_exists": true,
+      "condition": {
+       "type": 6,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 70,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x0003000C",
+       "stage": 3,
+       "count": 12
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 100,
+      "price": 600,
+      "level_exists": true,
+      "condition": {
+       "type": 4,
+       "type_name": "stage-sponsor-wins-count",
+       "value": "0x00040002",
+       "stage": 4,
+       "count": 2
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [
+     154
+    ],
+    "car_slot_names": [
+     "NEON"
+    ],
+    "named_by": [
+     "slot 154 NEON"
+    ]
+   },
+   {
+    "id": 26,
+    "name": "NEON_ENGINE",
+    "kind": "cosmetic",
+    "row": 25,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 50,
+      "price": 100,
+      "level_exists": true,
+      "condition": {
+       "type": 3,
+       "type_name": "stage-url-wins-count",
+       "value": "0x00040007",
+       "stage": 4,
+       "count": 7
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 100,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 3,
+       "type_name": "stage-url-wins-count",
+       "value": "0x00040007",
+       "stage": 4,
+       "count": 7
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 200,
+      "price": 600,
+      "level_exists": true,
+      "condition": {
+       "type": 3,
+       "type_name": "stage-url-wins-count",
+       "value": "0x00040007",
+       "stage": 4,
+       "count": 7
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [
+     155
+    ],
+    "car_slot_names": [
+     "NEON_ENGINE"
+    ],
+    "named_by": [
+     "slot 155 NEON_ENGINE"
+    ]
+   },
+   {
+    "id": 27,
+    "name": "NEON_CABIN",
+    "kind": "cosmetic",
+    "row": 26,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 10,
+      "price": 100,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00020006",
+       "stage": 2,
+       "count": 6
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 20,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x0003000F",
+       "stage": 3,
+       "count": 15
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 40,
+      "price": 600,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x0004001C",
+       "stage": 4,
+       "count": 28
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [
+     156,
+     158
+    ],
+    "car_slot_names": [
+     "NEON_CABIN",
+     "CABIN_NEON_FRAME"
+    ],
+    "named_by": [
+     "slot 156 NEON_CABIN",
+     "slot 158 CABIN_NEON_FRAME"
+    ]
+   },
+   {
+    "id": 28,
+    "name": "NEON_TRUNK",
+    "kind": "cosmetic",
+    "row": 27,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 50,
+      "price": 100,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x5FE3504C",
+       "shop": "IND_CAR_SPECIALTY_1"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 100,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x5FE3504C",
+       "shop": "IND_CAR_SPECIALTY_1"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 200,
+      "price": 600,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x5FE3504C",
+       "shop": "IND_CAR_SPECIALTY_1"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [
+     157
+    ],
+    "car_slot_names": [
+     "NEON_TRUNK"
+    ],
+    "named_by": [
+     "slot 157 NEON_TRUNK"
+    ]
+   },
+   {
+    "id": 29,
+    "name": "NOS_PURGE",
+    "kind": "cosmetic",
+    "row": 28,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 50,
+      "price": 100,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x98900619",
+       "shop": "UC_CAR_SPECIALTY"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 100,
+      "price": 200,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00040004",
+       "stage": 4,
+       "count": 4
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 200,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 3,
+       "type_name": "stage-url-wins-count",
+       "value": "0x00040001",
+       "stage": 4,
+       "count": 1
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [
+     162
+    ],
+    "car_slot_names": [
+     "NOS_PURGE"
+    ],
+    "named_by": [
+     "slot 162 NOS_PURGE"
+    ]
+   },
+   {
+    "id": 30,
+    "name": "TRUNK_AUDIO",
+    "kind": "cosmetic",
+    "row": 29,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 75,
+      "price": 150,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x98900619",
+       "shop": "UC_CAR_SPECIALTY"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 150,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x5FE3504D",
+       "shop": "IND_CAR_SPECIALTY_2"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 300,
+      "price": 1000,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x5FE3504C",
+       "shop": "IND_CAR_SPECIALTY_1"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [
+     34
+    ],
+    "car_slot_names": [
+     "TRUNK_AUDIO"
+    ],
+    "named_by": [
+     "slot 34 TRUNK_AUDIO"
+    ]
+   },
+   {
+    "id": 31,
+    "name": "TRUNK_AUDIO_COMPONENT",
+    "kind": "cosmetic",
+    "row": 30,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 40,
+      "price": 100,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x98900619",
+       "shop": "UC_CAR_SPECIALTY"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 50,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x5FE3504D",
+       "shop": "IND_CAR_SPECIALTY_2"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 60,
+      "price": 600,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x5FE3504C",
+       "shop": "IND_CAR_SPECIALTY_1"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46
+    ],
+    "car_slot_names": [
+     "TRUNK_AUDIO_COMP_0",
+     "TRUNK_AUDIO_COMP_1",
+     "TRUNK_AUDIO_COMP_2",
+     "TRUNK_AUDIO_COMP_3",
+     "TRUNK_AUDIO_COMP_4",
+     "TRUNK_AUDIO_COMP_5",
+     "TRUNK_AUDIO_COMP_6",
+     "TRUNK_AUDIO_COMP_7",
+     "TRUNK_AUDIO_COMP_8",
+     "TRUNK_AUDIO_COMP_9",
+     "TRUNK_AUDIO_COMP_10",
+     "TRUNK_AUDIO_COMP_11"
+    ],
+    "named_by": [
+     "slot 35 TRUNK_AUDIO_COMP_0",
+     "slot 36 TRUNK_AUDIO_COMP_1",
+     "slot 37 TRUNK_AUDIO_COMP_2",
+     "slot 38 TRUNK_AUDIO_COMP_3",
+     "slot 39 TRUNK_AUDIO_COMP_4",
+     "slot 40 TRUNK_AUDIO_COMP_5",
+     "slot 41 TRUNK_AUDIO_COMP_6",
+     "slot 42 TRUNK_AUDIO_COMP_7",
+     "slot 43 TRUNK_AUDIO_COMP_8",
+     "slot 44 TRUNK_AUDIO_COMP_9",
+     "slot 45 TRUNK_AUDIO_COMP_10",
+     "slot 46 TRUNK_AUDIO_COMP_11"
+    ]
+   },
+   {
+    "id": 32,
+    "name": "WINDOW_TINT",
+    "kind": "cosmetic",
+    "row": 31,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 20,
+      "price": 100,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00010002",
+       "stage": 1,
+       "count": 2
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 40,
+      "price": 200,
+      "level_exists": true,
+      "condition": {
+       "type": 4,
+       "type_name": "stage-sponsor-wins-count",
+       "value": "0x00030003",
+       "stage": 3,
+       "count": 3
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 100,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x0004001E",
+       "stage": 4,
+       "count": 30
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [
+     153
+    ],
+    "car_slot_names": [
+     "WINDOW_TINT"
+    ],
+    "named_by": [
+     "slot 153 WINDOW_TINT"
+    ]
+   },
+   {
+    "id": 33,
+    "name": "SPINNER",
+    "kind": "cosmetic",
+    "row": 32,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 200,
+      "price": 1000,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x98900619",
+       "shop": "UC_CAR_SPECIALTY"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 250,
+      "price": 1400,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x5FE3504D",
+       "shop": "IND_CAR_SPECIALTY_2"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [
+     31
+    ],
+    "car_slot_names": [
+     "SPINNER"
+    ],
+    "named_by": [
+     "slot 31 SPINNER",
+     "FRONT_WHEEL with a spinner sub-part (0x501EDA)"
+    ]
+   },
+   {
+    "id": 34,
+    "name": "SPLIT_HOOD",
+    "kind": "cosmetic",
+    "row": 33,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 300,
+      "price": 1700,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x5FE3504C",
+       "shop": "IND_CAR_SPECIALTY_1"
+      }
+     }
+    ],
+    "unique_visual_points": 400,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "HOOD with sub-type 5 - the split hood (0x501EFC)"
+    ]
+   },
+   {
+    "id": 35,
+    "name": "DOOR_STYLE",
+    "kind": "cosmetic",
+    "row": 34,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 300,
+      "price": 2000,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x5FE3504C",
+       "shop": "IND_CAR_SPECIALTY_1"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [
+     160
+    ],
+    "car_slot_names": [
+     "DOOR_STYLE"
+    ],
+    "named_by": [
+     "slot 160 DOOR_STYLE"
+    ]
+   },
+   {
+    "id": 36,
+    "name": "HYDRAULICS",
+    "kind": "cosmetic",
+    "row": 35,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 100,
+      "price": 750,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0xBCD35C47",
+       "shop": "CC_CAR_SPECIALTY"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 200,
+      "price": 1100,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x98900619",
+       "shop": "UC_CAR_SPECIALTY"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 300,
+      "price": 1600,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x5FE3504C",
+       "shop": "IND_CAR_SPECIALTY_1"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [
+     161
+    ],
+    "car_slot_names": [
+     "HYDRAULICS"
+    ],
+    "named_by": [
+     "slot 161 HYDRAULICS"
+    ]
+   },
+   {
+    "id": 37,
+    "name": "PAINT_GLOSS",
+    "kind": "cosmetic",
+    "row": 36,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 50,
+      "price": 200,
+      "level_exists": true,
+      "condition": {
+       "type": 6,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": 400,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": 800,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "BASE_PAINT type 'GLOSS'"
+    ]
+   },
+   {
+    "id": 38,
+    "name": "PAINT_METALLIC",
+    "kind": "cosmetic",
+    "row": 37,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": 200,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 50,
+      "price": 400,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x351B5B8A",
+       "shop": "SH_GRAPHICS"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": 800,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "BASE_PAINT type 'METAL'"
+    ]
+   },
+   {
+    "id": 39,
+    "name": "PAINT_PEARL",
+    "kind": "cosmetic",
+    "row": 38,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": 200,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": 400,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 50,
+      "price": 800,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x611B814A",
+       "shop": "IND_GRAPHICS"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "BASE_PAINT type 'PEARL'"
+    ]
+   },
+   {
+    "id": 40,
+    "name": "PAINT_ENGINE_HOSE",
+    "kind": "cosmetic",
+    "row": 39,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": 100,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": 200,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 10,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 3,
+       "type_name": "stage-url-wins-count",
+       "value": "0x00040007",
+       "stage": 4,
+       "count": 7
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [
+     68
+    ],
+    "car_slot_names": [
+     "PAINT_ENGINE"
+    ],
+    "named_by": [
+     "slot 68 PAINT_ENGINE",
+     "BASE_PAINT type 'HOSE'"
+    ]
+   },
+   {
+    "id": 41,
+    "name": "VINYL_GROUP_00",
+    "kind": "cosmetic",
+    "row": 40,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 20,
+      "price": 100,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x2B9FF067",
+       "shop": "UC_GRAPHICS"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": 300,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": 600,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "vinyl sub-type 0"
+    ]
+   },
+   {
+    "id": 42,
+    "name": "VINYL_GROUP_01",
+    "kind": "cosmetic",
+    "row": 41,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 20,
+      "price": 100,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x2B9FF067",
+       "shop": "UC_GRAPHICS"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": 300,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": 600,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "vinyl sub-type 1"
+    ]
+   },
+   {
+    "id": 43,
+    "name": "VINYL_GROUP_02",
+    "kind": "cosmetic",
+    "row": 42,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 20,
+      "price": 100,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x2B9FF067",
+       "shop": "UC_GRAPHICS"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": 300,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": 600,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "vinyl sub-type 2"
+    ]
+   },
+   {
+    "id": 44,
+    "name": "VINYL_GROUP_03",
+    "kind": "cosmetic",
+    "row": 43,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 20,
+      "price": 100,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x2B9FF067",
+       "shop": "UC_GRAPHICS"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": 300,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": 600,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "vinyl sub-type 3"
+    ]
+   },
+   {
+    "id": 45,
+    "name": "VINYL_GROUP_04",
+    "kind": "cosmetic",
+    "row": 44,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 20,
+      "price": 100,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x2B9FF067",
+       "shop": "UC_GRAPHICS"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": 300,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": 600,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "vinyl sub-type 4"
+    ]
+   },
+   {
+    "id": 46,
+    "name": "VINYL_GROUP_05",
+    "kind": "cosmetic",
+    "row": 45,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 20,
+      "price": 100,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x2B9FF067",
+       "shop": "UC_GRAPHICS"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": 300,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": 600,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "vinyl sub-type 5"
+    ]
+   },
+   {
+    "id": 47,
+    "name": "VINYL_GROUP_06",
+    "kind": "cosmetic",
+    "row": 46,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 20,
+      "price": 100,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x2B9FF067",
+       "shop": "UC_GRAPHICS"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": 300,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": 600,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "vinyl sub-type 6"
+    ]
+   },
+   {
+    "id": 48,
+    "name": "VINYL_GROUP_07",
+    "kind": "cosmetic",
+    "row": 47,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 20,
+      "price": 100,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x2B9FF067",
+       "shop": "UC_GRAPHICS"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": 300,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": 600,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "vinyl sub-type 7"
+    ]
+   },
+   {
+    "id": 49,
+    "name": "VINYL_GROUP_08",
+    "kind": "cosmetic",
+    "row": 48,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 20,
+      "price": 100,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0xCB1B31D5",
+       "shop": "CC_GRAPHICS"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": 300,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": 600,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "vinyl sub-type 8"
+    ]
+   },
+   {
+    "id": 50,
+    "name": "VINYL_GROUP_09",
+    "kind": "cosmetic",
+    "row": 49,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 20,
+      "price": 100,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0xCB1B31D5",
+       "shop": "CC_GRAPHICS"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": 300,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": 600,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "vinyl sub-type 9"
+    ]
+   },
+   {
+    "id": 51,
+    "name": "VINYL_GROUP_10",
+    "kind": "cosmetic",
+    "row": 50,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 20,
+      "price": 100,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0xCB1B31D5",
+       "shop": "CC_GRAPHICS"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": 300,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": 600,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "vinyl sub-type 10"
+    ]
+   },
+   {
+    "id": 52,
+    "name": "VINYL_GROUP_11",
+    "kind": "cosmetic",
+    "row": 51,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 20,
+      "price": 100,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0xCB1B31D5",
+       "shop": "CC_GRAPHICS"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": 300,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": 600,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "vinyl sub-type 11"
+    ]
+   },
+   {
+    "id": 53,
+    "name": "VINYL_GROUP_12",
+    "kind": "cosmetic",
+    "row": 52,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": 100,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 40,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x351B5B8A",
+       "shop": "SH_GRAPHICS"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": 600,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "vinyl sub-type 12"
+    ]
+   },
+   {
+    "id": 54,
+    "name": "VINYL_GROUP_13",
+    "kind": "cosmetic",
+    "row": 53,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": 100,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 40,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x351B5B8A",
+       "shop": "SH_GRAPHICS"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": 600,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "vinyl sub-type 13"
+    ]
+   },
+   {
+    "id": 55,
+    "name": "VINYL_GROUP_14",
+    "kind": "cosmetic",
+    "row": 54,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": 100,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": 300,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 80,
+      "price": 600,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x611B814A",
+       "shop": "IND_GRAPHICS"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "vinyl sub-type 25"
+    ]
+   },
+   {
+    "id": 56,
+    "name": "VINYL_GROUP_15",
+    "kind": "cosmetic",
+    "row": 55,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": 100,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": 300,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 80,
+      "price": 600,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x611B814A",
+       "shop": "IND_GRAPHICS"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "vinyl sub-type 14"
+    ]
+   },
+   {
+    "id": 57,
+    "name": "VINYL_GROUP_16",
+    "kind": "cosmetic",
+    "row": 56,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": 100,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": 300,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 80,
+      "price": 600,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x611B814A",
+       "shop": "IND_GRAPHICS"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "vinyl sub-type 15"
+    ]
+   },
+   {
+    "id": 58,
+    "name": "VINYL_GROUP_17",
+    "kind": "cosmetic",
+    "row": 57,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": 100,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 40,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x351B5B8A",
+       "shop": "SH_GRAPHICS"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": 600,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "vinyl sub-type 16"
+    ]
+   },
+   {
+    "id": 59,
+    "name": "VINYL_GROUP_18",
+    "kind": "cosmetic",
+    "row": 58,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": 100,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 40,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x351B5B8A",
+       "shop": "SH_GRAPHICS"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": 600,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "vinyl sub-type 17"
+    ]
+   },
+   {
+    "id": 60,
+    "name": "VINYL_GROUP_19",
+    "kind": "cosmetic",
+    "row": 59,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": 100,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 40,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x351B5B8A",
+       "shop": "SH_GRAPHICS"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": 600,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "vinyl sub-type 21"
+    ]
+   },
+   {
+    "id": 61,
+    "name": "VINYL_GROUP_20",
+    "kind": "cosmetic",
+    "row": 60,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": 100,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 40,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x351B5B8A",
+       "shop": "SH_GRAPHICS"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": 600,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "vinyl sub-type 22"
+    ]
+   },
+   {
+    "id": 62,
+    "name": "VINYL_GROUP_21",
+    "kind": "cosmetic",
+    "row": 61,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": 100,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": 300,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 80,
+      "price": 600,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x611B814A",
+       "shop": "IND_GRAPHICS"
+      }
+     }
+    ],
+    "unique_visual_points": 100,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "vinyl sub-type 24"
+    ]
+   },
+   {
+    "id": 63,
+    "name": "VINYL_GROUP_22",
+    "kind": "cosmetic",
+    "row": 62,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": 100,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": 300,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 80,
+      "price": 600,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x611B814A",
+       "shop": "IND_GRAPHICS"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "vinyl sub-type 26"
+    ]
+   },
+   {
+    "id": 64,
+    "name": "VINYL_GROUP_23",
+    "kind": "cosmetic",
+    "row": 63,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": 100,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 40,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x351B5B8A",
+       "shop": "SH_GRAPHICS"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": 900,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "vinyl sub-type 23"
+    ]
+   },
+   {
+    "id": 65,
+    "name": "VINYL_GROUP_24",
+    "kind": "cosmetic",
+    "row": 64,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": 100,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 40,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x351B5B8A",
+       "shop": "SH_GRAPHICS"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": 900,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "vinyl sub-type 18"
+    ]
+   },
+   {
+    "id": 66,
+    "name": "VINYL_GROUP_25",
+    "kind": "cosmetic",
+    "row": 65,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": 100,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 40,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x351B5B8A",
+       "shop": "SH_GRAPHICS"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": 900,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "vinyl sub-type 19"
+    ]
+   },
+   {
+    "id": 67,
+    "name": "VINYL_GROUP_26",
+    "kind": "cosmetic",
+    "row": 66,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": 100,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 40,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x351B5B8A",
+       "shop": "SH_GRAPHICS"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": 900,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "vinyl sub-type 20"
+    ]
+   },
+   {
+    "id": 68,
+    "name": "VINYL_GROUP_27",
+    "kind": "cosmetic",
+    "row": 67,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": 100,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 40,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x351B5B8A",
+       "shop": "SH_GRAPHICS"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": 900,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "vinyl sub-type 27"
+    ]
+   },
+   {
+    "id": 69,
+    "name": "CARBON_MIRROR",
+    "kind": "cosmetic",
+    "row": 68,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 75,
+      "price": 500,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00030003",
+       "stage": 3,
+       "count": 3
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 150,
+      "price": 750,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00040006",
+       "stage": 4,
+       "count": 6
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 300,
+      "price": 1000,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00050002",
+       "stage": 5,
+       "count": 2
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "carbon variant of slot 32 WING_MIRROR"
+    ]
+   },
+   {
+    "id": 70,
+    "name": "CARBON_ROOF_SCOOP",
+    "kind": "cosmetic",
+    "row": 69,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 75,
+      "price": 750,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00030003",
+       "stage": 3,
+       "count": 3
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 150,
+      "price": 900,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00040006",
+       "stage": 4,
+       "count": 6
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 300,
+      "price": 1300,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00050002",
+       "stage": 5,
+       "count": 2
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "carbon variant of slot 7 ROOF"
+    ]
+   },
+   {
+    "id": 71,
+    "name": "UNUSED_71",
+    "kind": "cosmetic",
+    "row": 70,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": []
+   },
+   {
+    "id": 72,
+    "name": "UNUSED_72",
+    "kind": "cosmetic",
+    "row": 71,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": []
+   },
+   {
+    "id": 73,
+    "name": "UNUSED_73",
+    "kind": "cosmetic",
+    "row": 72,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": []
+   },
+   {
+    "id": 74,
+    "name": "CARBON_SPOILER",
+    "kind": "cosmetic",
+    "row": 73,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 100,
+      "price": 1000,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00030003",
+       "stage": 3,
+       "count": 3
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 200,
+      "price": 1250,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00040006",
+       "stage": 4,
+       "count": 6
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 300,
+      "price": 1500,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00050002",
+       "stage": 5,
+       "count": 2
+      }
+     }
+    ],
+    "unique_visual_points": 400,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "carbon variant of slot 12 SPOILER"
+    ]
+   },
+   {
+    "id": 75,
+    "name": "CARBON_HOOD",
+    "kind": "cosmetic",
+    "row": 74,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 100,
+      "price": 1600,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00030009",
+       "stage": 3,
+       "count": 9
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 200,
+      "price": 2000,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00040012",
+       "stage": 4,
+       "count": 18
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 300,
+      "price": 2300,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x0005000C",
+       "stage": 5,
+       "count": 12
+      }
+     }
+    ],
+    "unique_visual_points": 400,
+    "car_slots": [],
+    "car_slot_names": [],
+    "named_by": [
+     "carbon variant of slot 9 HOOD"
+    ]
+   },
+   {
+    "id": 76,
+    "name": "DECAL",
+    "kind": "cosmetic",
+    "row": 75,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 5,
+      "price": 25,
+      "level_exists": true,
+      "condition": {
+       "type": 6,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 5,
+      "price": 60,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x351B5B8A",
+       "shop": "SH_GRAPHICS"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 5,
+      "price": 100,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x611B814A",
+       "shop": "IND_GRAPHICS"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     97,
+     98,
+     99,
+     100,
+     101,
+     102,
+     103,
+     104,
+     105,
+     106,
+     107,
+     108,
+     109,
+     110,
+     111,
+     112,
+     113,
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     130,
+     131,
+     132,
+     133,
+     134,
+     135,
+     136,
+     137,
+     138,
+     139,
+     140,
+     141,
+     142,
+     143,
+     144,
+     145,
+     146,
+     147,
+     148,
+     149,
+     150,
+     151,
+     152
+    ],
+    "car_slot_names": [
+     "DECAL_HOOD",
+     "DECAL_FRONT_WINDOW",
+     "DECAL_REAR_WINDOW",
+     "DECAL_LEFT_DOOR",
+     "DECAL_RIGHT_DOOR",
+     "DECAL_LEFT_QUARTER",
+     "DECAL_RIGHT_QUARTER",
+     "DECAL_HOOD_TEX0",
+     "DECAL_HOOD_TEX1",
+     "DECAL_HOOD_TEX2",
+     "DECAL_HOOD_TEX3",
+     "DECAL_HOOD_TEX4",
+     "DECAL_HOOD_TEX5",
+     "DECAL_HOOD_TEX6",
+     "DECAL_HOOD_TEX7",
+     "DECAL_FRONT_WINDOW_TEX0",
+     "DECAL_FRONT_WINDOW_TEX1",
+     "DECAL_FRONT_WINDOW_TEX2",
+     "DECAL_FRONT_WINDOW_TEX3",
+     "DECAL_FRONT_WINDOW_TEX4",
+     "DECAL_FRONT_WINDOW_TEX5",
+     "DECAL_FRONT_WINDOW_TEX6",
+     "DECAL_FRONT_WINDOW_TEX7",
+     "DECAL_REAR_WINDOW_TEX0",
+     "DECAL_REAR_WINDOW_TEX1",
+     "DECAL_REAR_WINDOW_TEX2",
+     "DECAL_REAR_WINDOW_TEX3",
+     "DECAL_REAR_WINDOW_TEX4",
+     "DECAL_REAR_WINDOW_TEX5",
+     "DECAL_REAR_WINDOW_TEX6",
+     "DECAL_REAR_WINDOW_TEX7",
+     "DECAL_LEFT_DOOR_TEX0",
+     "DECAL_LEFT_DOOR_TEX1",
+     "DECAL_LEFT_DOOR_TEX2",
+     "DECAL_LEFT_DOOR_TEX3",
+     "DECAL_LEFT_DOOR_TEX4",
+     "DECAL_LEFT_DOOR_TEX5",
+     "DECAL_LEFT_DOOR_TEX6",
+     "DECAL_LEFT_DOOR_TEX7",
+     "DECAL_RIGHT_DOOR_TEX0",
+     "DECAL_RIGHT_DOOR_TEX1",
+     "DECAL_RIGHT_DOOR_TEX2",
+     "DECAL_RIGHT_DOOR_TEX3",
+     "DECAL_RIGHT_DOOR_TEX4",
+     "DECAL_RIGHT_DOOR_TEX5",
+     "DECAL_RIGHT_DOOR_TEX6",
+     "DECAL_RIGHT_DOOR_TEX7",
+     "DECAL_LEFT_QUARTER_TEX0",
+     "DECAL_LEFT_QUARTER_TEX1",
+     "DECAL_LEFT_QUARTER_TEX2",
+     "DECAL_LEFT_QUARTER_TEX3",
+     "DECAL_LEFT_QUARTER_TEX4",
+     "DECAL_LEFT_QUARTER_TEX5",
+     "DECAL_LEFT_QUARTER_TEX6",
+     "DECAL_LEFT_QUARTER_TEX7",
+     "DECAL_RIGHT_QUARTER_TEX0",
+     "DECAL_RIGHT_QUARTER_TEX1",
+     "DECAL_RIGHT_QUARTER_TEX2",
+     "DECAL_RIGHT_QUARTER_TEX3",
+     "DECAL_RIGHT_QUARTER_TEX4",
+     "DECAL_RIGHT_QUARTER_TEX5",
+     "DECAL_RIGHT_QUARTER_TEX6",
+     "DECAL_RIGHT_QUARTER_TEX7"
+    ],
+    "named_by": [
+     "slot 52 DECAL_HOOD",
+     "slot 53 DECAL_FRONT_WINDOW",
+     "slot 54 DECAL_REAR_WINDOW",
+     "slot 55 DECAL_LEFT_DOOR",
+     "slot 56 DECAL_RIGHT_DOOR",
+     "slot 57 DECAL_LEFT_QUARTER",
+     "slot 58 DECAL_RIGHT_QUARTER",
+     "slot 97 DECAL_HOOD_TEX0",
+     "slot 98 DECAL_HOOD_TEX1",
+     "slot 99 DECAL_HOOD_TEX2",
+     "slot 100 DECAL_HOOD_TEX3",
+     "slot 101 DECAL_HOOD_TEX4",
+     "slot 102 DECAL_HOOD_TEX5",
+     "slot 103 DECAL_HOOD_TEX6",
+     "slot 104 DECAL_HOOD_TEX7",
+     "slot 105 DECAL_FRONT_WINDOW_TEX0",
+     "slot 106 DECAL_FRONT_WINDOW_TEX1",
+     "slot 107 DECAL_FRONT_WINDOW_TEX2",
+     "slot 108 DECAL_FRONT_WINDOW_TEX3",
+     "slot 109 DECAL_FRONT_WINDOW_TEX4",
+     "slot 110 DECAL_FRONT_WINDOW_TEX5",
+     "slot 111 DECAL_FRONT_WINDOW_TEX6",
+     "slot 112 DECAL_FRONT_WINDOW_TEX7",
+     "slot 113 DECAL_REAR_WINDOW_TEX0",
+     "slot 114 DECAL_REAR_WINDOW_TEX1",
+     "slot 115 DECAL_REAR_WINDOW_TEX2",
+     "slot 116 DECAL_REAR_WINDOW_TEX3",
+     "slot 117 DECAL_REAR_WINDOW_TEX4",
+     "slot 118 DECAL_REAR_WINDOW_TEX5",
+     "slot 119 DECAL_REAR_WINDOW_TEX6",
+     "slot 120 DECAL_REAR_WINDOW_TEX7",
+     "slot 121 DECAL_LEFT_DOOR_TEX0",
+     "slot 122 DECAL_LEFT_DOOR_TEX1",
+     "slot 123 DECAL_LEFT_DOOR_TEX2",
+     "slot 124 DECAL_LEFT_DOOR_TEX3",
+     "slot 125 DECAL_LEFT_DOOR_TEX4",
+     "slot 126 DECAL_LEFT_DOOR_TEX5",
+     "slot 127 DECAL_LEFT_DOOR_TEX6",
+     "slot 128 DECAL_LEFT_DOOR_TEX7",
+     "slot 129 DECAL_RIGHT_DOOR_TEX0",
+     "slot 130 DECAL_RIGHT_DOOR_TEX1",
+     "slot 131 DECAL_RIGHT_DOOR_TEX2",
+     "slot 132 DECAL_RIGHT_DOOR_TEX3",
+     "slot 133 DECAL_RIGHT_DOOR_TEX4",
+     "slot 134 DECAL_RIGHT_DOOR_TEX5",
+     "slot 135 DECAL_RIGHT_DOOR_TEX6",
+     "slot 136 DECAL_RIGHT_DOOR_TEX7",
+     "slot 137 DECAL_LEFT_QUARTER_TEX0",
+     "slot 138 DECAL_LEFT_QUARTER_TEX1",
+     "slot 139 DECAL_LEFT_QUARTER_TEX2",
+     "slot 140 DECAL_LEFT_QUARTER_TEX3",
+     "slot 141 DECAL_LEFT_QUARTER_TEX4",
+     "slot 142 DECAL_LEFT_QUARTER_TEX5",
+     "slot 143 DECAL_LEFT_QUARTER_TEX6",
+     "slot 144 DECAL_LEFT_QUARTER_TEX7",
+     "slot 145 DECAL_RIGHT_QUARTER_TEX0",
+     "slot 146 DECAL_RIGHT_QUARTER_TEX1",
+     "slot 147 DECAL_RIGHT_QUARTER_TEX2",
+     "slot 148 DECAL_RIGHT_QUARTER_TEX3",
+     "slot 149 DECAL_RIGHT_QUARTER_TEX4",
+     "slot 150 DECAL_RIGHT_QUARTER_TEX5",
+     "slot 151 DECAL_RIGHT_QUARTER_TEX6",
+     "slot 152 DECAL_RIGHT_QUARTER_TEX7"
+    ]
+   },
+   {
+    "id": 77,
+    "name": "PAINT_RIM",
+    "kind": "cosmetic",
+    "row": 76,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 10,
+      "price": 100,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x2B9FF067",
+       "shop": "UC_GRAPHICS"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 10,
+      "price": 200,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x351B5B8A",
+       "shop": "SH_GRAPHICS"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 10,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x611B814A",
+       "shop": "IND_GRAPHICS"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [
+     73
+    ],
+    "car_slot_names": [
+     "PAINT_RIM"
+    ],
+    "named_by": [
+     "slot 73 PAINT_RIM",
+     "BASE_PAINT type 'RIM'"
+    ]
+   },
+   {
+    "id": 78,
+    "name": "PAINT_EXHAUST_TIP",
+    "kind": "cosmetic",
+    "row": 77,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 10,
+      "price": 100,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x2B9FF067",
+       "shop": "UC_GRAPHICS"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 10,
+      "price": 200,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00030014",
+       "stage": 3,
+       "count": 20
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 10,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x611B814A",
+       "shop": "IND_GRAPHICS"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [
+     71
+    ],
+    "car_slot_names": [
+     "PAINT_EXHAUST"
+    ],
+    "named_by": [
+     "slot 71 PAINT_EXHAUST",
+     "BASE_PAINT type 'MUFFLER'"
+    ]
+   },
+   {
+    "id": 79,
+    "name": "PAINT_BRAKE",
+    "kind": "cosmetic",
+    "row": 78,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 10,
+      "price": 100,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0xBF965DDC",
+       "shop": "UC_PERF_SHOP"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 10,
+      "price": 200,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00030009",
+       "stage": 3,
+       "count": 9
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 10,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x611B814A",
+       "shop": "IND_GRAPHICS"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [
+     70
+    ],
+    "car_slot_names": [
+     "PAINT_BRAKE"
+    ],
+    "named_by": [
+     "slot 70 PAINT_BRAKE"
+    ]
+   },
+   {
+    "id": 80,
+    "name": "PAINT_SPOILER",
+    "kind": "cosmetic",
+    "row": 79,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 10,
+      "price": 100,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0xAF106D9E",
+       "shop": "UC_BODYSHOP"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 10,
+      "price": 200,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x351B5B8A",
+       "shop": "SH_GRAPHICS"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 10,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x611B814A",
+       "shop": "IND_GRAPHICS"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [
+     69
+    ],
+    "car_slot_names": [
+     "PAINT_SPOILER"
+    ],
+    "named_by": [
+     "slot 69 PAINT_SPOILER"
+    ]
+   },
+   {
+    "id": 81,
+    "name": "PAINT_SPINNER",
+    "kind": "cosmetic",
+    "row": 80,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": 100,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 10,
+      "price": 200,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x98900619",
+       "shop": "UC_CAR_SPECIALTY"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 10,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x5FE3504D",
+       "shop": "IND_CAR_SPECIALTY_2"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [
+     74
+    ],
+    "car_slot_names": [
+     "PAINT_SPINNER"
+    ],
+    "named_by": [
+     "slot 74 PAINT_SPINNER"
+    ]
+   },
+   {
+    "id": 82,
+    "name": "PAINT_TRUNK_AUDIO",
+    "kind": "cosmetic",
+    "row": 81,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": 100,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": 200,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 10,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x5FE3504C",
+       "shop": "IND_CAR_SPECIALTY_1"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [
+     72
+    ],
+    "car_slot_names": [
+     "PAINT_AUDIO"
+    ],
+    "named_by": [
+     "slot 72 PAINT_AUDIO"
+    ]
+   },
+   {
+    "id": 83,
+    "name": "PAINT_ROOF_SCOOP",
+    "kind": "cosmetic",
+    "row": 82,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 10,
+      "price": 100,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0xAF106D9E",
+       "shop": "UC_BODYSHOP"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 10,
+      "price": 200,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x351B5B8A",
+       "shop": "SH_GRAPHICS"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 10,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x611B814A",
+       "shop": "IND_GRAPHICS"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [
+     75
+    ],
+    "car_slot_names": [
+     "PAINT_ROOF"
+    ],
+    "named_by": [
+     "slot 75 PAINT_ROOF"
+    ]
+   },
+   {
+    "id": 84,
+    "name": "PAINT_MIRROR",
+    "kind": "cosmetic",
+    "row": 83,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": 10,
+      "price": 100,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0xAF106D9E",
+       "shop": "UC_BODYSHOP"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": 10,
+      "price": 200,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x351B5B8A",
+       "shop": "SH_GRAPHICS"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 10,
+      "price": 300,
+      "level_exists": true,
+      "condition": {
+       "type": 1,
+       "type_name": "shop-open",
+       "value": "0x611B814A",
+       "shop": "IND_GRAPHICS"
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [
+     76
+    ],
+    "car_slot_names": [
+     "PAINT_MIRROR"
+    ],
+    "named_by": [
+     "slot 76 PAINT_MIRROR"
+    ]
+   },
+   {
+    "id": 85,
+    "name": "CARBON_BODY_KIT",
+    "kind": "cosmetic",
+    "row": 84,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 1000,
+      "price": 10000,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x0005000E",
+       "stage": 5,
+       "count": 14
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [
+     93
+    ],
+    "car_slot_names": [
+     "KIT_CARBON"
+    ],
+    "named_by": [
+     "slot 93 KIT_CARBON"
+    ]
+   },
+   {
+    "id": 86,
+    "name": "CARBON_TRUNK",
+    "kind": "cosmetic",
+    "row": 85,
+    "levels": [
+     {
+      "level": 1,
+      "tag_level": 1,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 2,
+      "tag_level": 2,
+      "visual_rating_points": null,
+      "price": null,
+      "level_exists": false,
+      "condition": {
+       "type": 0,
+       "type_name": "none",
+       "value": "0x00000000"
+      }
+     },
+     {
+      "level": 3,
+      "tag_level": 3,
+      "visual_rating_points": 300,
+      "price": 5000,
+      "level_exists": true,
+      "condition": {
+       "type": 2,
+       "type_name": "stage-regular-wins-count",
+       "value": "0x00050008",
+       "stage": 5,
+       "count": 8
+      }
+     }
+    ],
+    "unique_visual_points": null,
+    "car_slots": [
+     96
+    ],
+    "car_slot_names": [
+     "TRUNK_CARBON"
+    ],
+    "named_by": [
+     "slot 96 TRUNK_CARBON"
+    ]
+   }
+  ]
+ },
+ "cars": {
+  "items": [
+   {
+    "key": "240SX",
+    "key_hash": "0x0150FB80",
+    "label": "CAR_NAME_240SX",
+    "text": "240SX",
+    "us_release_race": null,
+    "other_release_race": null,
+    "gated": false,
+    "is_suv": false
+   },
+   {
+    "key": "3000GT",
+    "key_hash": "0x2D7C9B5D",
+    "label": "CAR_NAME_3000GT",
+    "text": "3000GT",
+    "us_release_race": "S4_URL_4",
+    "other_release_race": "S4_URL_4",
+    "gated": true,
+    "is_suv": false
+   },
+   {
+    "key": "350Z",
+    "key_hash": "0x000AC6D1",
+    "label": "CAR_NAME_350Z",
+    "text": "350Z",
+    "us_release_race": "S4_URL_2",
+    "other_release_race": "S4_URL_2",
+    "gated": true,
+    "is_suv": false
+   },
+   {
+    "key": "4DR_SEDAN",
+    "key_hash": "0xF27F6A53",
+    "label": null,
+    "text": null,
+    "us_release_race": null,
+    "other_release_race": null,
+    "gated": false,
+    "is_suv": false
+   },
+   {
+    "key": "4DR_SEDAN02",
+    "key_hash": "0x90035175",
+    "label": null,
+    "text": null,
+    "us_release_race": null,
+    "other_release_race": null,
+    "gated": false,
+    "is_suv": false
+   },
+   {
+    "key": "A3",
+    "key_hash": "0x00000453",
+    "label": "CAR_NAME_A3",
+    "text": "A3",
+    "us_release_race": "S3_URL_7",
+    "other_release_race": "S3_URL_7",
+    "gated": true,
+    "is_suv": false
+   },
+   {
+    "key": "AMBULANCE",
+    "key_hash": "0x43A98EA7",
+    "label": null,
+    "text": null,
+    "us_release_race": null,
+    "other_release_race": null,
+    "gated": false,
+    "is_suv": false
+   },
+   {
+    "key": "BUS",
+    "key_hash": "0x000097A9",
+    "label": null,
+    "text": null,
+    "us_release_race": null,
+    "other_release_race": null,
+    "gated": false,
+    "is_suv": false
+   },
+   {
+    "key": "CELICA",
+    "key_hash": "0x545AEC60",
+    "label": "CAR_NAME_CELICA",
+    "text": "Celica",
+    "us_release_race": "S2_URL_3",
+    "other_release_race": "S3_URL_4",
+    "gated": true,
+    "is_suv": false
+   },
+   {
+    "key": "CIVIC",
+    "key_hash": "0x0290C04D",
+    "label": "CAR_NAME_CIVIC",
+    "text": "Civic",
+    "us_release_race": null,
+    "other_release_race": null,
+    "gated": false,
+    "is_suv": false
+   },
+   {
+    "key": "COROLLA",
+    "key_hash": "0xF77C13EB",
+    "label": "CAR_NAME_COROLLA",
+    "text": "Corolla",
+    "us_release_race": null,
+    "other_release_race": null,
+    "gated": false,
+    "is_suv": false
+   },
+   {
+    "key": "CORSA",
+    "key_hash": "0x0293FAD7",
+    "label": "CAR_NAME_CORSA",
+    "text": "Corsa",
+    "us_release_race": null,
+    "other_release_race": null,
+    "gated": false,
+    "is_suv": false
+   },
+   {
+    "key": "COUPE",
+    "key_hash": "0x0294073B",
+    "label": "CAR_NAME_COUPE",
+    "text": "Coupe",
+    "us_release_race": null,
+    "other_release_race": null,
+    "gated": false,
+    "is_suv": false
+   },
+   {
+    "key": "ECLIPSE",
+    "key_hash": "0x7502DA84",
+    "label": "CAR_NAME_ECLIPSE",
+    "text": "Eclipse",
+    "us_release_race": "S3_URL_8",
+    "other_release_race": "S3_URL_8",
+    "gated": true,
+    "is_suv": false
+   },
+   {
+    "key": "ESCALADE",
+    "key_hash": "0xCF704771",
+    "label": "CAR_NAME_ESCALADE",
+    "text": "Escalade",
+    "us_release_race": "S2_URL_1",
+    "other_release_race": "S2_URL_1",
+    "gated": true,
+    "is_suv": true
+   },
+   {
+    "key": "FIRETRUCK",
+    "key_hash": "0x83FBE66E",
+    "label": "CAR_NAME_FIRETRUCK",
+    "text": "Firetruck",
+    "us_release_race": null,
+    "other_release_race": null,
+    "gated": false,
+    "is_suv": false
+   },
+   {
+    "key": "FOCUS",
+    "key_hash": "0x02CA04DF",
+    "label": "CAR_NAME_FOCUS",
+    "text": "Focus",
+    "us_release_race": null,
+    "other_release_race": null,
+    "gated": false,
+    "is_suv": false
+   },
+   {
+    "key": "G35",
+    "key_hash": "0x0000A86E",
+    "label": "CAR_NAME_G35",
+    "text": "G35",
+    "us_release_race": "S4_URL_3",
+    "other_release_race": "S4_URL_3",
+    "gated": true,
+    "is_suv": false
+   },
+   {
+    "key": "GOLF",
+    "key_hash": "0x00163087",
+    "label": "CAR_NAME_GOLF",
+    "text": "Golf",
+    "us_release_race": "S3_URL_6",
+    "other_release_race": "S3_URL_7",
+    "gated": true,
+    "is_suv": false
+   },
+   {
+    "key": "GTO",
+    "key_hash": "0x0000ACC9",
+    "label": "CAR_NAME_GTO",
+    "text": "GTO",
+    "us_release_race": "S4_URL_5",
+    "other_release_race": "S4_URL_5",
+    "gated": true,
+    "is_suv": false
+   },
+   {
+    "key": "HATCHBACK",
+    "key_hash": "0x9F4E0878",
+    "label": null,
+    "text": null,
+    "us_release_race": null,
+    "other_release_race": null,
+    "gated": false,
+    "is_suv": false
+   },
+   {
+    "key": "HATCHBACK02",
+    "key_hash": "0xAAF20CDA",
+    "label": null,
+    "text": null,
+    "us_release_race": null,
+    "other_release_race": null,
+    "gated": false,
+    "is_suv": false
+   },
+   {
+    "key": "HUMMER",
+    "key_hash": "0x6126DD4D",
+    "label": "CAR_NAME_HUMMER",
+    "text": "Hummer H2",
+    "us_release_race": "S2_URL_2",
+    "other_release_race": "S2_URL_2",
+    "gated": true,
+    "is_suv": true
+   },
+   {
+    "key": "IMPREZAWRX",
+    "key_hash": "0xCF4458F8",
+    "label": "CAR_NAME_IMPREZAWRX",
+    "text": "WRX STi",
+    "us_release_race": "S5_URL_2",
+    "other_release_race": "S5_URL_2",
+    "gated": true,
+    "is_suv": false
+   },
+   {
+    "key": "IS300",
+    "key_hash": "0x030236EE",
+    "label": "CAR_NAME_IS300",
+    "text": "IS 300",
+    "us_release_race": "S3_URL_4",
+    "other_release_race": "S3_URL_5",
+    "gated": true,
+    "is_suv": false
+   },
+   {
+    "key": "LANCEREVO8",
+    "key_hash": "0x09D2EFF6",
+    "label": "CAR_NAME_LANCEREVO8",
+    "text": "Lancer",
+    "us_release_race": "S4_URL_7",
+    "other_release_race": "S4_URL_7",
+    "gated": true,
+    "is_suv": false
+   },
+   {
+    "key": "MIATA",
+    "key_hash": "0x03455D6B",
+    "label": "CAR_NAME_MIATA",
+    "text": "MX-5",
+    "us_release_race": "0x00000000",
+    "other_release_race": "S2_URL_2",
+    "gated": true,
+    "is_suv": false
+   },
+   {
+    "key": "MINIVAN",
+    "key_hash": "0xEAF7FC91",
+    "label": null,
+    "text": null,
+    "us_release_race": null,
+    "other_release_race": null,
+    "gated": false,
+    "is_suv": false
+   },
+   {
+    "key": "MUSTANGGT",
+    "key_hash": "0x35165819",
+    "label": "CAR_NAME_MUSTANGGT",
+    "text": "Mustang GT",
+    "us_release_race": "S4_URL_6",
+    "other_release_race": "S4_URL_6",
+    "gated": true,
+    "is_suv": false
+   },
+   {
+    "key": "NAVIGATOR",
+    "key_hash": "0x0219C94A",
+    "label": "CAR_NAME_NAVIGATOR",
+    "text": "Navigator",
+    "us_release_race": "S2_URL_1",
+    "other_release_race": "S2_URL_1",
+    "gated": true,
+    "is_suv": true
+   },
+   {
+    "key": "PANELVAN",
+    "key_hash": "0xA69DA174",
+    "label": null,
+    "text": null,
+    "us_release_race": null,
+    "other_release_race": null,
+    "gated": false,
+    "is_suv": false
+   },
+   {
+    "key": "PARCELVAN",
+    "key_hash": "0xA90CA25B",
+    "label": null,
+    "text": null,
+    "us_release_race": null,
+    "other_release_race": null,
+    "gated": false,
+    "is_suv": false
+   },
+   {
+    "key": "PEUGOT",
+    "key_hash": "0x72B2E513",
+    "label": "CAR_NAME_PEUGOT",
+    "text": "206",
+    "us_release_race": null,
+    "other_release_race": null,
+    "gated": false,
+    "is_suv": false
+   },
+   {
+    "key": "PEUGOT106",
+    "key_hash": "0x4B10070A",
+    "label": "CAR_NAME_PEUGOT106",
+    "text": "106",
+    "us_release_race": null,
+    "other_release_race": null,
+    "gated": false,
+    "is_suv": false
+   },
+   {
+    "key": "PICKUP",
+    "key_hash": "0x72F17A0B",
+    "label": null,
+    "text": null,
+    "us_release_race": null,
+    "other_release_race": null,
+    "gated": false,
+    "is_suv": false
+   },
+   {
+    "key": "RSX",
+    "key_hash": "0x0000DB7C",
+    "label": "CAR_NAME_RSX",
+    "text": "RSX",
+    "us_release_race": "S3_URL_7",
+    "other_release_race": "0x00000000",
+    "gated": true,
+    "is_suv": false
+   },
+   {
+    "key": "RX7",
+    "key_hash": "0x0000DC00",
+    "label": "CAR_NAME_RX7",
+    "text": "RX-7",
+    "us_release_race": "S4_URL_2",
+    "other_release_race": "S4_URL_2",
+    "gated": true,
+    "is_suv": false
+   },
+   {
+    "key": "RX8",
+    "key_hash": "0x0000DC01",
+    "label": "CAR_NAME_RX8",
+    "text": "RX-8",
+    "us_release_race": "S4_URL_1",
+    "other_release_race": "S4_URL_1",
+    "gated": true,
+    "is_suv": false
+   },
+   {
+    "key": "SENTRA",
+    "key_hash": "0x79AEBFEC",
+    "label": "CAR_NAME_SENTRA",
+    "text": "Sentra",
+    "us_release_race": "S2_URL_3",
+    "other_release_race": "S2_URL_3",
+    "gated": true,
+    "is_suv": false
+   },
+   {
+    "key": "SKYLINE",
+    "key_hash": "0xBE48375E",
+    "label": "CAR_NAME_SKYLINE",
+    "text": "Skyline",
+    "us_release_race": "S5_URL_1",
+    "other_release_race": "S5_URL_1",
+    "gated": true,
+    "is_suv": false
+   },
+   {
+    "key": "SUPRA",
+    "key_hash": "0x03B8C48A",
+    "label": "CAR_NAME_SUPRA",
+    "text": "Supra",
+    "us_release_race": "S3_URL_5",
+    "other_release_race": "S3_URL_6",
+    "gated": true,
+    "is_suv": false
+   },
+   {
+    "key": "SUV",
+    "key_hash": "0x0000DFFD",
+    "label": null,
+    "text": null,
+    "us_release_race": null,
+    "other_release_race": null,
+    "gated": false,
+    "is_suv": false
+   },
+   {
+    "key": "TAXI",
+    "key_hash": "0x001D1775",
+    "label": null,
+    "text": null,
+    "us_release_race": null,
+    "other_release_race": null,
+    "gated": false,
+    "is_suv": false
+   },
+   {
+    "key": "TAXI02",
+    "key_hash": "0x7BC0CF17",
+    "label": null,
+    "text": null,
+    "us_release_race": null,
+    "other_release_race": null,
+    "gated": false,
+    "is_suv": false
+   },
+   {
+    "key": "TIBURON",
+    "key_hash": "0x04FD0522",
+    "label": "CAR_NAME_TIBURON",
+    "text": "Hyundai",
+    "us_release_race": "S2_URL_2",
+    "other_release_race": "S2_URL_3",
+    "gated": true,
+    "is_suv": false
+   },
+   {
+    "key": "TT",
+    "key_hash": "0x000006E7",
+    "label": "CAR_NAME_TT",
+    "text": "TT",
+    "us_release_race": "S3_URL_8",
+    "other_release_race": "S3_URL_8",
+    "gated": true,
+    "is_suv": false
+   }
+  ]
+ }
+}

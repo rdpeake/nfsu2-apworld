@@ -1,0 +1,175 @@
+{
+ "section": "0x34A12",
+ "stride": 160,
+ "count": 24,
+ "shops": [
+  {
+   "index": 0,
+   "hash": "0x98900619",
+   "marker_hash": "0xBE816BCC",
+   "is_hidden": 1,
+   "stage_index": 2
+  },
+  {
+   "index": 1,
+   "hash": "0xA681EB22",
+   "marker_hash": "0x27E5F2CA",
+   "is_hidden": 0,
+   "stage_index": 10
+  },
+  {
+   "index": 2,
+   "hash": "0xAF106D9E",
+   "marker_hash": "0x795BB771",
+   "is_hidden": 1,
+   "stage_index": 2
+  },
+  {
+   "index": 3,
+   "hash": "0xB88BD8C1",
+   "marker_hash": "0x82D72294",
+   "is_hidden": 1,
+   "stage_index": 3
+  },
+  {
+   "index": 4,
+   "hash": "0xBCD35C47",
+   "marker_hash": "0xE2C4C1FA",
+   "is_hidden": 1,
+   "stage_index": 1
+  },
+  {
+   "index": 5,
+   "hash": "0xBE4383FA",
+   "marker_hash": "0x7E935F6D",
+   "is_hidden": 0,
+   "stage_index": 2
+  },
+  {
+   "index": 6,
+   "hash": "0xBF965DDC",
+   "marker_hash": "0xD34AE20F",
+   "is_hidden": 1,
+   "stage_index": 2
+  },
+  {
+   "index": 7,
+   "hash": "0xCB1B31D5",
+   "marker_hash": "0x95667BA8",
+   "is_hidden": 1,
+   "stage_index": 1
+  },
+  {
+   "index": 8,
+   "hash": "0xD5B35B4F",
+   "marker_hash": "0x056556A2",
+   "is_hidden": 1,
+   "stage_index": 5
+  },
+  {
+   "index": 9,
+   "hash": "0xD5B35B50",
+   "marker_hash": "0x056556A3",
+   "is_hidden": 1,
+   "stage_index": 4
+  },
+  {
+   "index": 10,
+   "hash": "0xEC17E618",
+   "marker_hash": "0xFFCC6A4B",
+   "is_hidden": 0,
+   "stage_index": 0
+  },
+  {
+   "index": 11,
+   "hash": "0x2033AE7C",
+   "marker_hash": "0xAA78B90F",
+   "is_hidden": 1,
+   "stage_index": 1
+  },
+  {
+   "index": 12,
+   "hash": "0x2033AE7D",
+   "marker_hash": "0xAA78B910",
+   "is_hidden": 1,
+   "stage_index": 1
+  },
+  {
+   "index": 13,
+   "hash": "0x2B9FF067",
+   "marker_hash": "0xF5EB3A3A",
+   "is_hidden": 1,
+   "stage_index": 2
+  },
+  {
+   "index": 14,
+   "hash": "0x351B5B8A",
+   "marker_hash": "0xFF66A55D",
+   "is_hidden": 1,
+   "stage_index": 3
+  },
+  {
+   "index": 15,
+   "hash": "0x3785AF31",
+   "marker_hash": "0x0A6C0C24",
+   "is_hidden": 1,
+   "stage_index": 5
+  },
+  {
+   "index": 16,
+   "hash": "0x3785AF32",
+   "marker_hash": "0x0A6C0C25",
+   "is_hidden": 1,
+   "stage_index": 4
+  },
+  {
+   "index": 17,
+   "hash": "0x4E79CD0A",
+   "marker_hash": "0x622E513D",
+   "is_hidden": 1,
+   "stage_index": 1
+  },
+  {
+   "index": 18,
+   "hash": "0x55446B8F",
+   "marker_hash": "0xF98D0C92",
+   "is_hidden": 0,
+   "stage_index": 0
+  },
+  {
+   "index": 19,
+   "hash": "0x5FE3504C",
+   "marker_hash": "0xC3F8BD1F",
+   "is_hidden": 1,
+   "stage_index": 5
+  },
+  {
+   "index": 20,
+   "hash": "0x5FE3504D",
+   "marker_hash": "0xC3F8BD20",
+   "is_hidden": 1,
+   "stage_index": 4
+  },
+  {
+   "index": 21,
+   "hash": "0x611B814A",
+   "marker_hash": "0x74D0057D",
+   "is_hidden": 1,
+   "stage_index": 4
+  },
+  {
+   "index": 22,
+   "hash": "0x724F047D",
+   "marker_hash": "0x3C9A4E50",
+   "is_hidden": 0,
+   "stage_index": 4
+  },
+  {
+   "index": 23,
+   "hash": "0x7FC8D0D0",
+   "marker_hash": "0x4018AC43",
+   "is_hidden": 0,
+   "stage_index": 1
+  }
+ ]
+}

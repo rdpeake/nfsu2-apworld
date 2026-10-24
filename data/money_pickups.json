@@ -1,0 +1,597 @@
+{
+ "section": "0x34A1E",
+ "stride": 12,
+ "count": 59,
+ "pickups": [
+  {
+   "index": 0,
+   "amount": 400,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 58,
+   "cond_value": "0x00000004",
+   "cond_event": null,
+   "hash": "0x215A1C19"
+  },
+  {
+   "index": 1,
+   "amount": 400,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 57,
+   "cond_value": "0x00000004",
+   "cond_event": null,
+   "hash": "0x215A1B94"
+  },
+  {
+   "index": 2,
+   "amount": 400,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 56,
+   "cond_value": "0x00000004",
+   "cond_event": null,
+   "hash": "0x215A1C14"
+  },
+  {
+   "index": 3,
+   "amount": 400,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 55,
+   "cond_value": "0x00000004",
+   "cond_event": null,
+   "hash": "0x215A1BFA"
+  },
+  {
+   "index": 4,
+   "amount": 400,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 54,
+   "cond_value": "0x00000004",
+   "cond_event": null,
+   "hash": "0x215A1BF9"
+  },
+  {
+   "index": 5,
+   "amount": 400,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 53,
+   "cond_value": "0x00000004",
+   "cond_event": null,
+   "hash": "0x215A1BF7"
+  },
+  {
+   "index": 6,
+   "amount": 400,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 52,
+   "cond_value": "0x00000004",
+   "cond_event": null,
+   "hash": "0x215A1BF6"
+  },
+  {
+   "index": 7,
+   "amount": 400,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 51,
+   "cond_value": "0x00000004",
+   "cond_event": null,
+   "hash": "0x215A1BF5"
+  },
+  {
+   "index": 8,
+   "amount": 400,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 50,
+   "cond_value": "0x00000004",
+   "cond_event": null,
+   "hash": "0x215A1BF3"
+  },
+  {
+   "index": 9,
+   "amount": 400,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 49,
+   "cond_value": "0x00000004",
+   "cond_event": null,
+   "hash": "0x215A1BF4"
+  },
+  {
+   "index": 10,
+   "amount": 200,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 48,
+   "cond_value": "0x00000003",
+   "cond_event": null,
+   "hash": "0x215A1B8F"
+  },
+  {
+   "index": 11,
+   "amount": 200,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 47,
+   "cond_value": "0x00000003",
+   "cond_event": null,
+   "hash": "0x215A1B6F"
+  },
+  {
+   "index": 12,
+   "amount": 200,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 46,
+   "cond_value": "0x00000003",
+   "cond_event": null,
+   "hash": "0x215A1BD7"
+  },
+  {
+   "index": 13,
+   "amount": 200,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 45,
+   "cond_value": "0x00000003",
+   "cond_event": null,
+   "hash": "0x215A1BD9"
+  },
+  {
+   "index": 14,
+   "amount": 200,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 44,
+   "cond_value": "0x00000003",
+   "cond_event": null,
+   "hash": "0x215A1BF1"
+  },
+  {
+   "index": 15,
+   "amount": 200,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 43,
+   "cond_value": "0x00000003",
+   "cond_event": null,
+   "hash": "0x215A1BB6"
+  },
+  {
+   "index": 16,
+   "amount": 200,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 42,
+   "cond_value": "0x00000003",
+   "cond_event": null,
+   "hash": "0x215A1BB4"
+  },
+  {
+   "index": 17,
+   "amount": 200,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 41,
+   "cond_value": "0x00000003",
+   "cond_event": null,
+   "hash": "0x215A1B92"
+  },
+  {
+   "index": 18,
+   "amount": 200,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 40,
+   "cond_value": "0x00000003",
+   "cond_event": null,
+   "hash": "0x215A1C15"
+  },
+  {
+   "index": 19,
+   "amount": 200,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 39,
+   "cond_value": "0x00000003",
+   "cond_event": null,
+   "hash": "0x215A1C13"
+  },
+  {
+   "index": 20,
+   "amount": 200,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 38,
+   "cond_value": "0x00000003",
+   "cond_event": null,
+   "hash": "0x215A1C12"
+  },
+  {
+   "index": 21,
+   "amount": 200,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 37,
+   "cond_value": "0x00000003",
+   "cond_event": null,
+   "hash": "0x215A1BF8"
+  },
+  {
+   "index": 22,
+   "amount": 100,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 36,
+   "cond_value": "0x00000002",
+   "cond_event": null,
+   "hash": "0x215A1B97"
+  },
+  {
+   "index": 23,
+   "amount": 100,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 35,
+   "cond_value": "0x00000002",
+   "cond_event": null,
+   "hash": "0x215A1BD4"
+  },
+  {
+   "index": 24,
+   "amount": 100,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 34,
+   "cond_value": "0x00000002",
+   "cond_event": null,
+   "hash": "0x215A1BD1"
+  },
+  {
+   "index": 25,
+   "amount": 100,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 33,
+   "cond_value": "0x00000002",
+   "cond_event": null,
+   "hash": "0x215A1BB1"
+  },
+  {
+   "index": 26,
+   "amount": 100,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 32,
+   "cond_value": "0x00000002",
+   "cond_event": null,
+   "hash": "0x215A1B8E"
+  },
+  {
+   "index": 27,
+   "amount": 100,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 31,
+   "cond_value": "0x00000002",
+   "cond_event": null,
+   "hash": "0x215A1B70"
+  },
+  {
+   "index": 28,
+   "amount": 100,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 30,
+   "cond_value": "0x00000002",
+   "cond_event": null,
+   "hash": "0x215A1C1B"
+  },
+  {
+   "index": 29,
+   "amount": 100,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 29,
+   "cond_value": "0x00000002",
+   "cond_event": null,
+   "hash": "0x215A1BF2"
+  },
+  {
+   "index": 30,
+   "amount": 50,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 28,
+   "cond_value": "0x00000001",
+   "cond_event": null,
+   "hash": "0x215A1BB2"
+  },
+  {
+   "index": 31,
+   "amount": 50,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 27,
+   "cond_value": "0x00000001",
+   "cond_event": null,
+   "hash": "0x215A1B95"
+  },
+  {
+   "index": 32,
+   "amount": 50,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 26,
+   "cond_value": "0x00000001",
+   "cond_event": null,
+   "hash": "0x215A1B91"
+  },
+  {
+   "index": 33,
+   "amount": 50,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 25,
+   "cond_value": "0x00000001",
+   "cond_event": null,
+   "hash": "0x215A1B75"
+  },
+  {
+   "index": 34,
+   "amount": 50,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 24,
+   "cond_value": "0x00000001",
+   "cond_event": null,
+   "hash": "0x215A1BAF"
+  },
+  {
+   "index": 35,
+   "amount": 50,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 23,
+   "cond_value": "0x00000001",
+   "cond_event": null,
+   "hash": "0x215A1BD2"
+  },
+  {
+   "index": 36,
+   "amount": 50,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 22,
+   "cond_value": "0x00000001",
+   "cond_event": null,
+   "hash": "0x215A1C1A"
+  },
+  {
+   "index": 37,
+   "amount": 50,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 21,
+   "cond_value": "0x00000001",
+   "cond_event": null,
+   "hash": "0x215A1BB8"
+  },
+  {
+   "index": 38,
+   "amount": 50,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 20,
+   "cond_value": "0x00000001",
+   "cond_event": null,
+   "hash": "0x215A1BD8"
+  },
+  {
+   "index": 39,
+   "amount": 50,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 19,
+   "cond_value": "0x00000001",
+   "cond_event": null,
+   "hash": "0x215A1BD6"
+  },
+  {
+   "index": 40,
+   "amount": 50,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 18,
+   "cond_value": "0x00000001",
+   "cond_event": null,
+   "hash": "0x215A1BD0"
+  },
+  {
+   "index": 41,
+   "amount": 50,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 17,
+   "cond_value": "0x00000001",
+   "cond_event": null,
+   "hash": "0x215A1C18"
+  },
+  {
+   "index": 42,
+   "amount": 50,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 16,
+   "cond_value": "0x00000001",
+   "cond_event": null,
+   "hash": "0x215A1BD3"
+  },
+  {
+   "index": 43,
+   "amount": 50,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 15,
+   "cond_value": "0x00000001",
+   "cond_event": null,
+   "hash": "0x215A1BD5"
+  },
+  {
+   "index": 44,
+   "amount": 50,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 14,
+   "cond_value": "0x00000000",
+   "cond_event": null,
+   "hash": "0x215A1B76"
+  },
+  {
+   "index": 45,
+   "amount": 50,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 13,
+   "cond_value": "0x00000000",
+   "cond_event": null,
+   "hash": "0x215A1BB5"
+  },
+  {
+   "index": 46,
+   "amount": 50,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 12,
+   "cond_value": "0x00000000",
+   "cond_event": null,
+   "hash": "0x215A1C17"
+  },
+  {
+   "index": 47,
+   "amount": 50,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 11,
+   "cond_value": "0x00000000",
+   "cond_event": null,
+   "hash": "0x215A1BB0"
+  },
+  {
+   "index": 48,
+   "amount": 50,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 10,
+   "cond_value": "0x00000000",
+   "cond_event": null,
+   "hash": "0x215A1BB7"
+  },
+  {
+   "index": 49,
+   "amount": 50,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 9,
+   "cond_value": "0x00000000",
+   "cond_event": null,
+   "hash": "0x215A1BB3"
+  },
+  {
+   "index": 50,
+   "amount": 50,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 8,
+   "cond_value": "0x00000000",
+   "cond_event": null,
+   "hash": "0x215A1C16"
+  },
+  {
+   "index": 51,
+   "amount": 50,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 7,
+   "cond_value": "0x00000000",
+   "cond_event": null,
+   "hash": "0x215A1B73"
+  },
+  {
+   "index": 52,
+   "amount": 50,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 6,
+   "cond_value": "0x00000000",
+   "cond_event": null,
+   "hash": "0x215A1B96"
+  },
+  {
+   "index": 53,
+   "amount": 50,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 5,
+   "cond_value": "0x00000000",
+   "cond_event": null,
+   "hash": "0x215A1B93"
+  },
+  {
+   "index": 54,
+   "amount": 50,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 4,
+   "cond_value": "0x00000000",
+   "cond_event": null,
+   "hash": "0x215A1B90"
+  },
+  {
+   "index": 55,
+   "amount": 50,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 3,
+   "cond_value": "0x00000000",
+   "cond_event": null,
+   "hash": "0x215A1B71"
+  },
+  {
+   "index": 56,
+   "amount": 50,
+   "condition": 1,
+   "condition_name": "RACE",
+   "marker_id": 2,
+   "cond_value": "0x00000000",
+   "cond_event": null,
+   "hash": "0x215A1B6E"
+  },
+  {
+   "index": 57,
+   "amount": 50,
+   "condition": 0,
+   "condition_name": "ALWAYS",
+   "marker_id": 1,
+   "cond_value": "0x00000000",
+   "cond_event": null,
+   "hash": "0x215A1B72"
+  },
+  {
+   "index": 58,
+   "amount": 50,
+   "condition": 0,
+   "condition_name": "ALWAYS",
+   "marker_id": 0,
+   "cond_value": "0x00000000",
+   "cond_event": null,
+   "hash": "0x215A1B74"
+  }
+ ]
+}

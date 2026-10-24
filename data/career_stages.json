@@ -1,0 +1,211 @@
+{
+ "section": "0x34A18",
+ "stride": 80,
+ "count": 6,
+ "stages": [
+  {
+   "row": 0,
+   "stage_index": 0,
+   "regular_race_pool": 3,
+   "url_race_count": 0,
+   "required_dvd_count": 0,
+   "num_sponsors": 0,
+   "outrun_stake": 100,
+   "sponsor_slots": [],
+   "opponent_perf_ramp_len": 1,
+   "opponent_perf_floor": 0.0,
+   "opponent_perf_ceil": 0.0,
+   "goal_hash": "0xDD60E403",
+   "goal_event_index": 87,
+   "goal_name": "DDAY_EVENT_B",
+   "hidden_cap": -1,
+   "rule": "goal_race",
+   "stats_multiplier": 1,
+   "stats_multiplier_suv_race": 1
+  },
+  {
+   "row": 1,
+   "stage_index": 1,
+   "regular_race_pool": 5,
+   "url_race_count": 0,
+   "required_dvd_count": 0,
+   "num_sponsors": 0,
+   "outrun_stake": 100,
+   "sponsor_slots": [],
+   "opponent_perf_ramp_len": 5,
+   "opponent_perf_floor": 0.0,
+   "opponent_perf_ceil": 1.0,
+   "goal_hash": "0x00000000",
+   "goal_event_index": null,
+   "goal_name": null,
+   "hidden_cap": -1,
+   "rule": "all_races_of_stage",
+   "stats_multiplier": 1,
+   "stats_multiplier_suv_race": 1
+  },
+  {
+   "row": 2,
+   "stage_index": 2,
+   "regular_race_pool": 18,
+   "url_race_count": 3,
+   "required_dvd_count": 1,
+   "num_sponsors": 5,
+   "outrun_stake": 100,
+   "sponsor_slots": [
+    {
+     "hash": "0x167A374F",
+     "required_races_won": 1
+    },
+    {
+     "hash": "0x8D5F9D88",
+     "required_races_won": 1
+    },
+    {
+     "hash": "0x988F810A",
+     "required_races_won": 1
+    },
+    {
+     "hash": "0x001D532A",
+     "required_races_won": 1
+    },
+    {
+     "hash": "0x245061B8",
+     "required_races_won": 1
+    }
+   ],
+   "opponent_perf_ramp_len": 16,
+   "opponent_perf_floor": 0.0,
+   "opponent_perf_ceil": 3.0,
+   "goal_hash": "0x1185EF08",
+   "goal_event_index": 133,
+   "goal_name": "S2_URL_3",
+   "hidden_cap": 4,
+   "rule": "goal_race",
+   "stats_multiplier": 3,
+   "stats_multiplier_suv_race": 1
+  },
+  {
+   "row": 3,
+   "stage_index": 3,
+   "regular_race_pool": 29,
+   "url_race_count": 5,
+   "required_dvd_count": 2,
+   "num_sponsors": 5,
+   "outrun_stake": 100,
+   "sponsor_slots": [
+    {
+     "hash": "0x02835F45",
+     "required_races_won": 1
+    },
+    {
+     "hash": "0x001B04FA",
+     "required_races_won": 1
+    },
+    {
+     "hash": "0x50317998",
+     "required_races_won": 1
+    },
+    {
+     "hash": "0x5E8C69AF",
+     "required_races_won": 1
+    },
+    {
+     "hash": "0xD474AA5C",
+     "required_races_won": 1
+    }
+   ],
+   "opponent_perf_ramp_len": 28,
+   "opponent_perf_floor": 3.0,
+   "opponent_perf_ceil": 4.0,
+   "goal_hash": "0x5E802BCE",
+   "goal_event_index": 209,
+   "goal_name": "S3_URL_8",
+   "hidden_cap": 8,
+   "rule": "goal_race",
+   "stats_multiplier": 3,
+   "stats_multiplier_suv_race": 1
+  },
+  {
+   "row": 4,
+   "stage_index": 4,
+   "regular_race_pool": 41,
+   "url_race_count": 7,
+   "required_dvd_count": 3,
+   "num_sponsors": 5,
+   "outrun_stake": 250,
+   "sponsor_slots": [
+    {
+     "hash": "0x47B671D6",
+     "required_races_won": 1
+    },
+    {
+     "hash": "0x7A6EA227",
+     "required_races_won": 1
+    },
+    {
+     "hash": "0x0000C9EF",
+     "required_races_won": 1
+    },
+    {
+     "hash": "0x02B77FEB",
+     "required_races_won": 1
+    },
+    {
+     "hash": "0x52ED3C96",
+     "required_races_won": 1
+    }
+   ],
+   "opponent_perf_ramp_len": 40,
+   "opponent_perf_floor": 4.0,
+   "opponent_perf_ceil": 8.0,
+   "goal_hash": "0xAB7A688E",
+   "goal_event_index": 35,
+   "goal_name": "S4_URL_7",
+   "hidden_cap": 10,
+   "rule": "goal_race",
+   "stats_multiplier": 3,
+   "stats_multiplier_suv_race": 1
+  },
+  {
+   "row": 5,
+   "stage_index": 5,
+   "regular_race_pool": 45,
+   "url_race_count": 9,
+   "required_dvd_count": 4,
+   "num_sponsors": 5,
+   "outrun_stake": 400,
+   "sponsor_slots": [
+    {
+     "hash": "0x0324AC97",
+     "required_races_won": 1
+    },
+    {
+     "hash": "0x1F2D04B9",
+     "required_races_won": 1
+    },
+    {
+     "hash": "0xD225289A",
+     "required_races_won": 1
+    },
+    {
+     "hash": "0x135647D8",
+     "required_races_won": 1
+    },
+    {
+     "hash": "0x5E96E1BE",
+     "required_races_won": 1
+    }
+   ],
+   "opponent_perf_ramp_len": 47,
+   "opponent_perf_floor": 8.0,
+   "opponent_perf_ceil": 10.0,
+   "goal_hash": "0x04CCE3E1",
+   "goal_event_index": 121,
+   "goal_name": "S5_CIRCUIT_36",
+   "hidden_cap": 10,
+   "rule": "goal_race",
+   "stats_multiplier": 3,
+   "stats_multiplier_suv_race": 1
+  }
+ ]
+}

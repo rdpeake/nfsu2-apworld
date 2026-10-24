@@ -1,0 +1,3155 @@
+{
+ "section": "0x34A1C",
+ "stride": 40,
+ "count": 86,
+ "conditions": 258,
+ "cond_type_tally": {
+  "always": 19,
+  "shop_open": 88,
+  "count_regular_wins": 47,
+  "count_url_wins": 11,
+  "count_sponsor_wins": 5
+ },
+ "parts": [
+  {
+   "id": 1,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 6,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x0003000D",
+     "stage_index": 3,
+     "threshold": 13
+    },
+    {
+     "level": 3,
+     "cond_type": 3,
+     "cond": "count_url_wins",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00040007",
+     "stage_index": 4,
+     "threshold": 7
+    }
+   ],
+   "kind": "performance"
+  },
+  {
+   "id": 2,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 6,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00030004",
+     "stage_index": 3,
+     "threshold": 4
+    },
+    {
+     "level": 3,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x0004000E",
+     "stage_index": 4,
+     "threshold": 14
+    }
+   ],
+   "kind": "performance"
+  },
+  {
+   "id": 3,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 6,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00030012",
+     "stage_index": 3,
+     "threshold": 18
+    },
+    {
+     "level": 3,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x0004001A",
+     "stage_index": 4,
+     "threshold": 26
+    }
+   ],
+   "kind": "performance"
+  },
+  {
+   "id": 4,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 6,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00040001",
+     "stage_index": 4,
+     "threshold": 1
+    },
+    {
+     "level": 3,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0xD5B35B4F",
+     "shop_hash": "0xD5B35B4F",
+     "shop_name": "IND_PERF_SHOP_1"
+    }
+   ],
+   "kind": "performance"
+  },
+  {
+   "id": 5,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 6,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00040006",
+     "stage_index": 4,
+     "threshold": 6
+    },
+    {
+     "level": 3,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0xD5B35B4F",
+     "shop_hash": "0xD5B35B4F",
+     "shop_name": "IND_PERF_SHOP_1"
+    }
+   ],
+   "kind": "performance"
+  },
+  {
+   "id": 6,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0xBF965DDC",
+     "shop_hash": "0xBF965DDC",
+     "shop_name": "UC_PERF_SHOP"
+    },
+    {
+     "level": 2,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0xD5B35B50",
+     "shop_hash": "0xD5B35B50",
+     "shop_name": "IND_PERF_SHOP_2"
+    },
+    {
+     "level": 3,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0xD5B35B4F",
+     "shop_hash": "0xD5B35B4F",
+     "shop_name": "IND_PERF_SHOP_1"
+    }
+   ],
+   "kind": "performance"
+  },
+  {
+   "id": 7,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0xBF965DDC",
+     "shop_hash": "0xBF965DDC",
+     "shop_name": "UC_PERF_SHOP"
+    },
+    {
+     "level": 2,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0xD5B35B50",
+     "shop_hash": "0xD5B35B50",
+     "shop_name": "IND_PERF_SHOP_2"
+    },
+    {
+     "level": 3,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0xD5B35B4F",
+     "shop_hash": "0xD5B35B4F",
+     "shop_name": "IND_PERF_SHOP_1"
+    }
+   ],
+   "kind": "performance"
+  },
+  {
+   "id": 8,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0xBF965DDC",
+     "shop_hash": "0xBF965DDC",
+     "shop_name": "UC_PERF_SHOP"
+    },
+    {
+     "level": 2,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0xD5B35B50",
+     "shop_hash": "0xD5B35B50",
+     "shop_name": "IND_PERF_SHOP_2"
+    },
+    {
+     "level": 3,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0xD5B35B4F",
+     "shop_hash": "0xD5B35B4F",
+     "shop_name": "IND_PERF_SHOP_1"
+    }
+   ],
+   "kind": "performance"
+  },
+  {
+   "id": 9,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 3,
+     "cond": "count_url_wins",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00020003",
+     "stage_index": 2,
+     "threshold": 3
+    },
+    {
+     "level": 2,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x0004000A",
+     "stage_index": 4,
+     "threshold": 10
+    },
+    {
+     "level": 3,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0xD5B35B4F",
+     "shop_hash": "0xD5B35B4F",
+     "shop_name": "IND_PERF_SHOP_1"
+    }
+   ],
+   "kind": "performance"
+  },
+  {
+   "id": 10,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 6,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 6,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 3,
+     "cond_type": 6,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00000000"
+    }
+   ],
+   "kind": "performance"
+  },
+  {
+   "id": 11,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 50,
+     "price": 250,
+     "level_exists": true,
+     "value": "0xAF106D9E",
+     "shop_hash": "0xAF106D9E",
+     "shop_name": "UC_BODYSHOP"
+    },
+    {
+     "level": 2,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 100,
+     "price": 500,
+     "level_exists": true,
+     "value": "0x00020003",
+     "stage_index": 2,
+     "threshold": 3
+    },
+    {
+     "level": 3,
+     "cond_type": 4,
+     "cond": "count_sponsor_wins",
+     "visual_rating_points": 200,
+     "price": 1000,
+     "level_exists": true,
+     "value": "0x00030001",
+     "stage_index": 3,
+     "threshold": 1
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 12,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 50,
+     "price": 200,
+     "level_exists": true,
+     "value": "0xAF106D9E",
+     "shop_hash": "0xAF106D9E",
+     "shop_name": "UC_BODYSHOP"
+    },
+    {
+     "level": 2,
+     "cond_type": 3,
+     "cond": "count_url_wins",
+     "visual_rating_points": 100,
+     "price": 400,
+     "level_exists": true,
+     "value": "0x00030005",
+     "stage_index": 3,
+     "threshold": 5
+    },
+    {
+     "level": 3,
+     "cond_type": 4,
+     "cond": "count_sponsor_wins",
+     "visual_rating_points": 200,
+     "price": 600,
+     "level_exists": true,
+     "value": "0x00040003",
+     "stage_index": 4,
+     "threshold": 3
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 13,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 6,
+     "cond": "always",
+     "visual_rating_points": 75,
+     "price": 400,
+     "level_exists": true,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 150,
+     "price": 800,
+     "level_exists": true,
+     "value": "0x00030008",
+     "stage_index": 3,
+     "threshold": 8
+    },
+    {
+     "level": 3,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 200,
+     "price": 1000,
+     "level_exists": true,
+     "value": "0x00040018",
+     "stage_index": 4,
+     "threshold": 24
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 14,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 6,
+     "cond": "always",
+     "visual_rating_points": 50,
+     "price": 150,
+     "level_exists": true,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 3,
+     "cond": "count_url_wins",
+     "visual_rating_points": 100,
+     "price": 250,
+     "level_exists": true,
+     "value": "0x00030003",
+     "stage_index": 3,
+     "threshold": 3
+    },
+    {
+     "level": 3,
+     "cond_type": 3,
+     "cond": "count_url_wins",
+     "visual_rating_points": 150,
+     "price": 350,
+     "level_exists": true,
+     "value": "0x00040003",
+     "stage_index": 4,
+     "threshold": 3
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 15,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 6,
+     "cond": "always",
+     "visual_rating_points": 50,
+     "price": 100,
+     "level_exists": true,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 100,
+     "price": 200,
+     "level_exists": true,
+     "value": "0x00030005",
+     "stage_index": 3,
+     "threshold": 5
+    },
+    {
+     "level": 3,
+     "cond_type": 4,
+     "cond": "count_sponsor_wins",
+     "visual_rating_points": 150,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x00040001",
+     "stage_index": 4,
+     "threshold": 1
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 16,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 6,
+     "cond": "always",
+     "visual_rating_points": 60,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 120,
+     "price": 450,
+     "level_exists": true,
+     "value": "0xB88BD8C1",
+     "shop_hash": "0xB88BD8C1",
+     "shop_name": "SH_BODYSHOP"
+    },
+    {
+     "level": 3,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 250,
+     "price": 600,
+     "level_exists": true,
+     "value": "0x3785AF31",
+     "shop_hash": "0x3785AF31",
+     "shop_name": "IND_BODYSHOP_1"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 17,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 6,
+     "cond": "always",
+     "visual_rating_points": 60,
+     "price": 400,
+     "level_exists": true,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 120,
+     "price": 800,
+     "level_exists": true,
+     "value": "0xB88BD8C1",
+     "shop_hash": "0xB88BD8C1",
+     "shop_name": "SH_BODYSHOP"
+    },
+    {
+     "level": 3,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 250,
+     "price": 1200,
+     "level_exists": true,
+     "value": "0x3785AF31",
+     "shop_hash": "0x3785AF31",
+     "shop_name": "IND_BODYSHOP_1"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 18,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 6,
+     "cond": "always",
+     "visual_rating_points": 60,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 120,
+     "price": 750,
+     "level_exists": true,
+     "value": "0xB88BD8C1",
+     "shop_hash": "0xB88BD8C1",
+     "shop_name": "SH_BODYSHOP"
+    },
+    {
+     "level": 3,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 250,
+     "price": 1000,
+     "level_exists": true,
+     "value": "0x3785AF31",
+     "shop_hash": "0x3785AF31",
+     "shop_name": "IND_BODYSHOP_1"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 19,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 40,
+     "price": 100,
+     "level_exists": true,
+     "value": "0x00020004",
+     "stage_index": 2,
+     "threshold": 4
+    },
+    {
+     "level": 2,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 80,
+     "price": 200,
+     "level_exists": true,
+     "value": "0x0003000A",
+     "stage_index": 3,
+     "threshold": 10
+    },
+    {
+     "level": 3,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 120,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x0004000C",
+     "stage_index": 4,
+     "threshold": 12
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 20,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 50,
+     "price": 100,
+     "level_exists": true,
+     "value": "0x0002000A",
+     "stage_index": 2,
+     "threshold": 10
+    },
+    {
+     "level": 2,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 100,
+     "price": 250,
+     "level_exists": true,
+     "value": "0x00030010",
+     "stage_index": 3,
+     "threshold": 16
+    },
+    {
+     "level": 3,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 150,
+     "price": 500,
+     "level_exists": true,
+     "value": "0x00040016",
+     "stage_index": 4,
+     "threshold": 22
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 21,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 40,
+     "price": 100,
+     "level_exists": true,
+     "value": "0x00010004",
+     "stage_index": 1,
+     "threshold": 4
+    },
+    {
+     "level": 2,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 80,
+     "price": 200,
+     "level_exists": true,
+     "value": "0x00040002",
+     "stage_index": 4,
+     "threshold": 2
+    },
+    {
+     "level": 3,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 120,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x00040014",
+     "stage_index": 4,
+     "threshold": 20
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 22,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 3,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00000000"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 23,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 6,
+     "cond": "always",
+     "visual_rating_points": 100,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 3,
+     "cond": "count_url_wins",
+     "visual_rating_points": 100,
+     "price": 500,
+     "level_exists": true,
+     "value": "0x00030001",
+     "stage_index": 3,
+     "threshold": 1
+    },
+    {
+     "level": 3,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 100,
+     "price": 1200,
+     "level_exists": true,
+     "value": "0x00050004",
+     "stage_index": 5,
+     "threshold": 4
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 24,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 6,
+     "cond": "always",
+     "visual_rating_points": 20,
+     "price": 200,
+     "level_exists": true,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 40,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x00030003",
+     "stage_index": 3,
+     "threshold": 3
+    },
+    {
+     "level": 3,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 60,
+     "price": 550,
+     "level_exists": true,
+     "value": "0x00040013",
+     "stage_index": 4,
+     "threshold": 19
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 25,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 6,
+     "cond": "always",
+     "visual_rating_points": 50,
+     "price": 200,
+     "level_exists": true,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 70,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x0003000C",
+     "stage_index": 3,
+     "threshold": 12
+    },
+    {
+     "level": 3,
+     "cond_type": 4,
+     "cond": "count_sponsor_wins",
+     "visual_rating_points": 100,
+     "price": 600,
+     "level_exists": true,
+     "value": "0x00040002",
+     "stage_index": 4,
+     "threshold": 2
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 26,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 3,
+     "cond": "count_url_wins",
+     "visual_rating_points": 50,
+     "price": 100,
+     "level_exists": true,
+     "value": "0x00040007",
+     "stage_index": 4,
+     "threshold": 7
+    },
+    {
+     "level": 2,
+     "cond_type": 3,
+     "cond": "count_url_wins",
+     "visual_rating_points": 100,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x00040007",
+     "stage_index": 4,
+     "threshold": 7
+    },
+    {
+     "level": 3,
+     "cond_type": 3,
+     "cond": "count_url_wins",
+     "visual_rating_points": 200,
+     "price": 600,
+     "level_exists": true,
+     "value": "0x00040007",
+     "stage_index": 4,
+     "threshold": 7
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 27,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 10,
+     "price": 100,
+     "level_exists": true,
+     "value": "0x00020006",
+     "stage_index": 2,
+     "threshold": 6
+    },
+    {
+     "level": 2,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 20,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x0003000F",
+     "stage_index": 3,
+     "threshold": 15
+    },
+    {
+     "level": 3,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 40,
+     "price": 600,
+     "level_exists": true,
+     "value": "0x0004001C",
+     "stage_index": 4,
+     "threshold": 28
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 28,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 50,
+     "price": 100,
+     "level_exists": true,
+     "value": "0x5FE3504C",
+     "shop_hash": "0x5FE3504C",
+     "shop_name": "IND_CAR_SPECIALTY_1"
+    },
+    {
+     "level": 2,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 100,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x5FE3504C",
+     "shop_hash": "0x5FE3504C",
+     "shop_name": "IND_CAR_SPECIALTY_1"
+    },
+    {
+     "level": 3,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 200,
+     "price": 600,
+     "level_exists": true,
+     "value": "0x5FE3504C",
+     "shop_hash": "0x5FE3504C",
+     "shop_name": "IND_CAR_SPECIALTY_1"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 29,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 50,
+     "price": 100,
+     "level_exists": true,
+     "value": "0x98900619",
+     "shop_hash": "0x98900619",
+     "shop_name": "UC_CAR_SPECIALTY"
+    },
+    {
+     "level": 2,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 100,
+     "price": 200,
+     "level_exists": true,
+     "value": "0x00040004",
+     "stage_index": 4,
+     "threshold": 4
+    },
+    {
+     "level": 3,
+     "cond_type": 3,
+     "cond": "count_url_wins",
+     "visual_rating_points": 200,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x00040001",
+     "stage_index": 4,
+     "threshold": 1
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 30,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 75,
+     "price": 150,
+     "level_exists": true,
+     "value": "0x98900619",
+     "shop_hash": "0x98900619",
+     "shop_name": "UC_CAR_SPECIALTY"
+    },
+    {
+     "level": 2,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 150,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x5FE3504D",
+     "shop_hash": "0x5FE3504D",
+     "shop_name": "IND_CAR_SPECIALTY_2"
+    },
+    {
+     "level": 3,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 300,
+     "price": 1000,
+     "level_exists": true,
+     "value": "0x5FE3504C",
+     "shop_hash": "0x5FE3504C",
+     "shop_name": "IND_CAR_SPECIALTY_1"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 31,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 40,
+     "price": 100,
+     "level_exists": true,
+     "value": "0x98900619",
+     "shop_hash": "0x98900619",
+     "shop_name": "UC_CAR_SPECIALTY"
+    },
+    {
+     "level": 2,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 50,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x5FE3504D",
+     "shop_hash": "0x5FE3504D",
+     "shop_name": "IND_CAR_SPECIALTY_2"
+    },
+    {
+     "level": 3,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 60,
+     "price": 600,
+     "level_exists": true,
+     "value": "0x5FE3504C",
+     "shop_hash": "0x5FE3504C",
+     "shop_name": "IND_CAR_SPECIALTY_1"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 32,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 20,
+     "price": 100,
+     "level_exists": true,
+     "value": "0x00010002",
+     "stage_index": 1,
+     "threshold": 2
+    },
+    {
+     "level": 2,
+     "cond_type": 4,
+     "cond": "count_sponsor_wins",
+     "visual_rating_points": 40,
+     "price": 200,
+     "level_exists": true,
+     "value": "0x00030003",
+     "stage_index": 3,
+     "threshold": 3
+    },
+    {
+     "level": 3,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 100,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x0004001E",
+     "stage_index": 4,
+     "threshold": 30
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 33,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 200,
+     "price": 1000,
+     "level_exists": true,
+     "value": "0x98900619",
+     "shop_hash": "0x98900619",
+     "shop_name": "UC_CAR_SPECIALTY"
+    },
+    {
+     "level": 3,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 250,
+     "price": 1400,
+     "level_exists": true,
+     "value": "0x5FE3504D",
+     "shop_hash": "0x5FE3504D",
+     "shop_name": "IND_CAR_SPECIALTY_2"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 34,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 3,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 300,
+     "price": 1700,
+     "level_exists": true,
+     "value": "0x5FE3504C",
+     "shop_hash": "0x5FE3504C",
+     "shop_name": "IND_CAR_SPECIALTY_1"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 35,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 3,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 300,
+     "price": 2000,
+     "level_exists": true,
+     "value": "0x5FE3504C",
+     "shop_hash": "0x5FE3504C",
+     "shop_name": "IND_CAR_SPECIALTY_1"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 36,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 100,
+     "price": 750,
+     "level_exists": true,
+     "value": "0xBCD35C47",
+     "shop_hash": "0xBCD35C47",
+     "shop_name": "CC_CAR_SPECIALTY"
+    },
+    {
+     "level": 2,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 200,
+     "price": 1100,
+     "level_exists": true,
+     "value": "0x98900619",
+     "shop_hash": "0x98900619",
+     "shop_name": "UC_CAR_SPECIALTY"
+    },
+    {
+     "level": 3,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 300,
+     "price": 1600,
+     "level_exists": true,
+     "value": "0x5FE3504C",
+     "shop_hash": "0x5FE3504C",
+     "shop_name": "IND_CAR_SPECIALTY_1"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 37,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 6,
+     "cond": "always",
+     "visual_rating_points": 50,
+     "price": 200,
+     "level_exists": true,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 400,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 3,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 800,
+     "level_exists": false,
+     "value": "0x00000000"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 38,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 200,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 50,
+     "price": 400,
+     "level_exists": true,
+     "value": "0x351B5B8A",
+     "shop_hash": "0x351B5B8A",
+     "shop_name": "SH_GRAPHICS"
+    },
+    {
+     "level": 3,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 800,
+     "level_exists": false,
+     "value": "0x00000000"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 39,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 200,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 400,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 3,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 50,
+     "price": 800,
+     "level_exists": true,
+     "value": "0x611B814A",
+     "shop_hash": "0x611B814A",
+     "shop_name": "IND_GRAPHICS"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 40,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 100,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 200,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 3,
+     "cond_type": 3,
+     "cond": "count_url_wins",
+     "visual_rating_points": 10,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x00040007",
+     "stage_index": 4,
+     "threshold": 7
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 41,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 20,
+     "price": 100,
+     "level_exists": true,
+     "value": "0x2B9FF067",
+     "shop_hash": "0x2B9FF067",
+     "shop_name": "UC_GRAPHICS"
+    },
+    {
+     "level": 2,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 300,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 3,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 600,
+     "level_exists": false,
+     "value": "0x00000000"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 42,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 20,
+     "price": 100,
+     "level_exists": true,
+     "value": "0x2B9FF067",
+     "shop_hash": "0x2B9FF067",
+     "shop_name": "UC_GRAPHICS"
+    },
+    {
+     "level": 2,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 300,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 3,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 600,
+     "level_exists": false,
+     "value": "0x00000000"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 43,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 20,
+     "price": 100,
+     "level_exists": true,
+     "value": "0x2B9FF067",
+     "shop_hash": "0x2B9FF067",
+     "shop_name": "UC_GRAPHICS"
+    },
+    {
+     "level": 2,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 300,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 3,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 600,
+     "level_exists": false,
+     "value": "0x00000000"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 44,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 20,
+     "price": 100,
+     "level_exists": true,
+     "value": "0x2B9FF067",
+     "shop_hash": "0x2B9FF067",
+     "shop_name": "UC_GRAPHICS"
+    },
+    {
+     "level": 2,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 300,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 3,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 600,
+     "level_exists": false,
+     "value": "0x00000000"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 45,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 20,
+     "price": 100,
+     "level_exists": true,
+     "value": "0x2B9FF067",
+     "shop_hash": "0x2B9FF067",
+     "shop_name": "UC_GRAPHICS"
+    },
+    {
+     "level": 2,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 300,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 3,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 600,
+     "level_exists": false,
+     "value": "0x00000000"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 46,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 20,
+     "price": 100,
+     "level_exists": true,
+     "value": "0x2B9FF067",
+     "shop_hash": "0x2B9FF067",
+     "shop_name": "UC_GRAPHICS"
+    },
+    {
+     "level": 2,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 300,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 3,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 600,
+     "level_exists": false,
+     "value": "0x00000000"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 47,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 20,
+     "price": 100,
+     "level_exists": true,
+     "value": "0x2B9FF067",
+     "shop_hash": "0x2B9FF067",
+     "shop_name": "UC_GRAPHICS"
+    },
+    {
+     "level": 2,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 300,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 3,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 600,
+     "level_exists": false,
+     "value": "0x00000000"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 48,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 20,
+     "price": 100,
+     "level_exists": true,
+     "value": "0x2B9FF067",
+     "shop_hash": "0x2B9FF067",
+     "shop_name": "UC_GRAPHICS"
+    },
+    {
+     "level": 2,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 300,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 3,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 600,
+     "level_exists": false,
+     "value": "0x00000000"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 49,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 20,
+     "price": 100,
+     "level_exists": true,
+     "value": "0xCB1B31D5",
+     "shop_hash": "0xCB1B31D5",
+     "shop_name": "CC_GRAPHICS"
+    },
+    {
+     "level": 2,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 300,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 3,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 600,
+     "level_exists": false,
+     "value": "0x00000000"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 50,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 20,
+     "price": 100,
+     "level_exists": true,
+     "value": "0xCB1B31D5",
+     "shop_hash": "0xCB1B31D5",
+     "shop_name": "CC_GRAPHICS"
+    },
+    {
+     "level": 2,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 300,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 3,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 600,
+     "level_exists": false,
+     "value": "0x00000000"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 51,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 20,
+     "price": 100,
+     "level_exists": true,
+     "value": "0xCB1B31D5",
+     "shop_hash": "0xCB1B31D5",
+     "shop_name": "CC_GRAPHICS"
+    },
+    {
+     "level": 2,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 300,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 3,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 600,
+     "level_exists": false,
+     "value": "0x00000000"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 52,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 20,
+     "price": 100,
+     "level_exists": true,
+     "value": "0xCB1B31D5",
+     "shop_hash": "0xCB1B31D5",
+     "shop_name": "CC_GRAPHICS"
+    },
+    {
+     "level": 2,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 300,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 3,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 600,
+     "level_exists": false,
+     "value": "0x00000000"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 53,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 100,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 40,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x351B5B8A",
+     "shop_hash": "0x351B5B8A",
+     "shop_name": "SH_GRAPHICS"
+    },
+    {
+     "level": 3,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 600,
+     "level_exists": false,
+     "value": "0x00000000"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 54,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 100,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 40,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x351B5B8A",
+     "shop_hash": "0x351B5B8A",
+     "shop_name": "SH_GRAPHICS"
+    },
+    {
+     "level": 3,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 600,
+     "level_exists": false,
+     "value": "0x00000000"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 55,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 100,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 300,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 3,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 80,
+     "price": 600,
+     "level_exists": true,
+     "value": "0x611B814A",
+     "shop_hash": "0x611B814A",
+     "shop_name": "IND_GRAPHICS"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 56,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 100,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 300,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 3,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 80,
+     "price": 600,
+     "level_exists": true,
+     "value": "0x611B814A",
+     "shop_hash": "0x611B814A",
+     "shop_name": "IND_GRAPHICS"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 57,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 100,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 300,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 3,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 80,
+     "price": 600,
+     "level_exists": true,
+     "value": "0x611B814A",
+     "shop_hash": "0x611B814A",
+     "shop_name": "IND_GRAPHICS"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 58,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 100,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 40,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x351B5B8A",
+     "shop_hash": "0x351B5B8A",
+     "shop_name": "SH_GRAPHICS"
+    },
+    {
+     "level": 3,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 600,
+     "level_exists": false,
+     "value": "0x00000000"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 59,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 100,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 40,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x351B5B8A",
+     "shop_hash": "0x351B5B8A",
+     "shop_name": "SH_GRAPHICS"
+    },
+    {
+     "level": 3,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 600,
+     "level_exists": false,
+     "value": "0x00000000"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 60,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 100,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 40,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x351B5B8A",
+     "shop_hash": "0x351B5B8A",
+     "shop_name": "SH_GRAPHICS"
+    },
+    {
+     "level": 3,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 600,
+     "level_exists": false,
+     "value": "0x00000000"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 61,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 100,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 40,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x351B5B8A",
+     "shop_hash": "0x351B5B8A",
+     "shop_name": "SH_GRAPHICS"
+    },
+    {
+     "level": 3,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 600,
+     "level_exists": false,
+     "value": "0x00000000"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 62,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 100,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 300,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 3,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 80,
+     "price": 600,
+     "level_exists": true,
+     "value": "0x611B814A",
+     "shop_hash": "0x611B814A",
+     "shop_name": "IND_GRAPHICS"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 63,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 100,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 300,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 3,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 80,
+     "price": 600,
+     "level_exists": true,
+     "value": "0x611B814A",
+     "shop_hash": "0x611B814A",
+     "shop_name": "IND_GRAPHICS"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 64,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 100,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 40,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x351B5B8A",
+     "shop_hash": "0x351B5B8A",
+     "shop_name": "SH_GRAPHICS"
+    },
+    {
+     "level": 3,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 900,
+     "level_exists": false,
+     "value": "0x00000000"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 65,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 100,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 40,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x351B5B8A",
+     "shop_hash": "0x351B5B8A",
+     "shop_name": "SH_GRAPHICS"
+    },
+    {
+     "level": 3,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 900,
+     "level_exists": false,
+     "value": "0x00000000"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 66,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 100,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 40,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x351B5B8A",
+     "shop_hash": "0x351B5B8A",
+     "shop_name": "SH_GRAPHICS"
+    },
+    {
+     "level": 3,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 900,
+     "level_exists": false,
+     "value": "0x00000000"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 67,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 100,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 40,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x351B5B8A",
+     "shop_hash": "0x351B5B8A",
+     "shop_name": "SH_GRAPHICS"
+    },
+    {
+     "level": 3,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 900,
+     "level_exists": false,
+     "value": "0x00000000"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 68,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 100,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 40,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x351B5B8A",
+     "shop_hash": "0x351B5B8A",
+     "shop_name": "SH_GRAPHICS"
+    },
+    {
+     "level": 3,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 900,
+     "level_exists": false,
+     "value": "0x00000000"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 69,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 75,
+     "price": 500,
+     "level_exists": true,
+     "value": "0x00030003",
+     "stage_index": 3,
+     "threshold": 3
+    },
+    {
+     "level": 2,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 150,
+     "price": 750,
+     "level_exists": true,
+     "value": "0x00040006",
+     "stage_index": 4,
+     "threshold": 6
+    },
+    {
+     "level": 3,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 300,
+     "price": 1000,
+     "level_exists": true,
+     "value": "0x00050002",
+     "stage_index": 5,
+     "threshold": 2
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 70,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 75,
+     "price": 750,
+     "level_exists": true,
+     "value": "0x00030003",
+     "stage_index": 3,
+     "threshold": 3
+    },
+    {
+     "level": 2,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 150,
+     "price": 900,
+     "level_exists": true,
+     "value": "0x00040006",
+     "stage_index": 4,
+     "threshold": 6
+    },
+    {
+     "level": 3,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 300,
+     "price": 1300,
+     "level_exists": true,
+     "value": "0x00050002",
+     "stage_index": 5,
+     "threshold": 2
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 71,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 3,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00000000"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 72,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 3,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00000000"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 73,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 3,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00000000"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 74,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 100,
+     "price": 1000,
+     "level_exists": true,
+     "value": "0x00030003",
+     "stage_index": 3,
+     "threshold": 3
+    },
+    {
+     "level": 2,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 200,
+     "price": 1250,
+     "level_exists": true,
+     "value": "0x00040006",
+     "stage_index": 4,
+     "threshold": 6
+    },
+    {
+     "level": 3,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 300,
+     "price": 1500,
+     "level_exists": true,
+     "value": "0x00050002",
+     "stage_index": 5,
+     "threshold": 2
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 75,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 100,
+     "price": 1600,
+     "level_exists": true,
+     "value": "0x00030009",
+     "stage_index": 3,
+     "threshold": 9
+    },
+    {
+     "level": 2,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 200,
+     "price": 2000,
+     "level_exists": true,
+     "value": "0x00040012",
+     "stage_index": 4,
+     "threshold": 18
+    },
+    {
+     "level": 3,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 300,
+     "price": 2300,
+     "level_exists": true,
+     "value": "0x0005000C",
+     "stage_index": 5,
+     "threshold": 12
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 76,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 6,
+     "cond": "always",
+     "visual_rating_points": 5,
+     "price": 25,
+     "level_exists": true,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 5,
+     "price": 60,
+     "level_exists": true,
+     "value": "0x351B5B8A",
+     "shop_hash": "0x351B5B8A",
+     "shop_name": "SH_GRAPHICS"
+    },
+    {
+     "level": 3,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 5,
+     "price": 100,
+     "level_exists": true,
+     "value": "0x611B814A",
+     "shop_hash": "0x611B814A",
+     "shop_name": "IND_GRAPHICS"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 77,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 10,
+     "price": 100,
+     "level_exists": true,
+     "value": "0x2B9FF067",
+     "shop_hash": "0x2B9FF067",
+     "shop_name": "UC_GRAPHICS"
+    },
+    {
+     "level": 2,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 10,
+     "price": 200,
+     "level_exists": true,
+     "value": "0x351B5B8A",
+     "shop_hash": "0x351B5B8A",
+     "shop_name": "SH_GRAPHICS"
+    },
+    {
+     "level": 3,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 10,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x611B814A",
+     "shop_hash": "0x611B814A",
+     "shop_name": "IND_GRAPHICS"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 78,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 10,
+     "price": 100,
+     "level_exists": true,
+     "value": "0x2B9FF067",
+     "shop_hash": "0x2B9FF067",
+     "shop_name": "UC_GRAPHICS"
+    },
+    {
+     "level": 2,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 10,
+     "price": 200,
+     "level_exists": true,
+     "value": "0x00030014",
+     "stage_index": 3,
+     "threshold": 20
+    },
+    {
+     "level": 3,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 10,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x611B814A",
+     "shop_hash": "0x611B814A",
+     "shop_name": "IND_GRAPHICS"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 79,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 10,
+     "price": 100,
+     "level_exists": true,
+     "value": "0xBF965DDC",
+     "shop_hash": "0xBF965DDC",
+     "shop_name": "UC_PERF_SHOP"
+    },
+    {
+     "level": 2,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 10,
+     "price": 200,
+     "level_exists": true,
+     "value": "0x00030009",
+     "stage_index": 3,
+     "threshold": 9
+    },
+    {
+     "level": 3,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 10,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x611B814A",
+     "shop_hash": "0x611B814A",
+     "shop_name": "IND_GRAPHICS"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 80,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 10,
+     "price": 100,
+     "level_exists": true,
+     "value": "0xAF106D9E",
+     "shop_hash": "0xAF106D9E",
+     "shop_name": "UC_BODYSHOP"
+    },
+    {
+     "level": 2,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 10,
+     "price": 200,
+     "level_exists": true,
+     "value": "0x351B5B8A",
+     "shop_hash": "0x351B5B8A",
+     "shop_name": "SH_GRAPHICS"
+    },
+    {
+     "level": 3,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 10,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x611B814A",
+     "shop_hash": "0x611B814A",
+     "shop_name": "IND_GRAPHICS"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 81,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 100,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 10,
+     "price": 200,
+     "level_exists": true,
+     "value": "0x98900619",
+     "shop_hash": "0x98900619",
+     "shop_name": "UC_CAR_SPECIALTY"
+    },
+    {
+     "level": 3,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 10,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x5FE3504D",
+     "shop_hash": "0x5FE3504D",
+     "shop_name": "IND_CAR_SPECIALTY_2"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 82,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 100,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": 200,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 3,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 10,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x5FE3504C",
+     "shop_hash": "0x5FE3504C",
+     "shop_name": "IND_CAR_SPECIALTY_1"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 83,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 10,
+     "price": 100,
+     "level_exists": true,
+     "value": "0xAF106D9E",
+     "shop_hash": "0xAF106D9E",
+     "shop_name": "UC_BODYSHOP"
+    },
+    {
+     "level": 2,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 10,
+     "price": 200,
+     "level_exists": true,
+     "value": "0x351B5B8A",
+     "shop_hash": "0x351B5B8A",
+     "shop_name": "SH_GRAPHICS"
+    },
+    {
+     "level": 3,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 10,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x611B814A",
+     "shop_hash": "0x611B814A",
+     "shop_name": "IND_GRAPHICS"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 84,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 10,
+     "price": 100,
+     "level_exists": true,
+     "value": "0xAF106D9E",
+     "shop_hash": "0xAF106D9E",
+     "shop_name": "UC_BODYSHOP"
+    },
+    {
+     "level": 2,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 10,
+     "price": 200,
+     "level_exists": true,
+     "value": "0x351B5B8A",
+     "shop_hash": "0x351B5B8A",
+     "shop_name": "SH_GRAPHICS"
+    },
+    {
+     "level": 3,
+     "cond_type": 1,
+     "cond": "shop_open",
+     "visual_rating_points": 10,
+     "price": 300,
+     "level_exists": true,
+     "value": "0x611B814A",
+     "shop_hash": "0x611B814A",
+     "shop_name": "IND_GRAPHICS"
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 85,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 3,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 1000,
+     "price": 10000,
+     "level_exists": true,
+     "value": "0x0005000E",
+     "stage_index": 5,
+     "threshold": 14
+    }
+   ],
+   "kind": "cosmetic"
+  },
+  {
+   "id": 86,
+   "levels": [
+    {
+     "level": 1,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 2,
+     "cond_type": 0,
+     "cond": "always",
+     "visual_rating_points": -1,
+     "price": -1,
+     "level_exists": false,
+     "value": "0x00000000"
+    },
+    {
+     "level": 3,
+     "cond_type": 2,
+     "cond": "count_regular_wins",
+     "visual_rating_points": 300,
+     "price": 5000,
+     "level_exists": true,
+     "value": "0x00050008",
+     "stage_index": 5,
+     "threshold": 8
+    }
+   ],
+   "kind": "cosmetic"
+  }
+ ]
+}

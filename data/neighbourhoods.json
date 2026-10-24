@@ -1,0 +1,71 @@
+{
+ "stride": 8,
+ "count": 13,
+ "entries": [
+  {
+   "index": 0,
+   "name": "JACKSON_HEIGHTS",
+   "hash": "0x423B3BD3"
+  },
+  {
+   "index": 1,
+   "name": "PIGEON_PARK",
+   "hash": "0x1D59976E"
+  },
+  {
+   "index": 2,
+   "name": "BEACON_HILL_EAST",
+   "hash": "0x57C31EBB"
+  },
+  {
+   "index": 3,
+   "name": "BEACON_HILL_WEST",
+   "hash": "0x57CD0E91"
+  },
+  {
+   "index": 4,
+   "name": "HOTELS",
+   "hash": "0x60BDFFCE"
+  },
+  {
+   "index": 5,
+   "name": "FINANCE",
+   "hash": "0xD01BCE73"
+  },
+  {
+   "index": 6,
+   "name": "FORT_UNION",
+   "hash": "0x5AE835A2"
+  },
+  {
+   "index": 7,
+   "name": "EL_NORTE",
+   "hash": "0xF6D63DD7"
+  },
+  {
+   "index": 8,
+   "name": "SOUTH_MARKET",
+   "hash": "0x033F8BB5"
+  },
+  {
+   "index": 9,
+   "name": "STADIUM",
+   "hash": "0xD18FF6D6"
+  },
+  {
+   "index": 10,
+   "name": "AIRPORT",
+   "hash": "0x4F8940A0"
+  },
+  {
+   "index": 11,
+   "name": "COAL_HARBOUR_EAST",
+   "hash": "0xF7CF0B7C"
+  },
+  {
+   "index": 12,
+   "name": "COAL_HARBOUR_WEST",
+   "hash": "0xF7D8FB52"
+  }
+ ]
+}
