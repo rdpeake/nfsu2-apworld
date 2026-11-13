@@ -1,0 +1,7 @@
+{
+ "_note": "Where the game-side mod is published. repo is the GitHub project whose releases carry nfsu2_ap.asi; version, url and sha256 describe one release. While url and sha256 are empty the installer asks for the .asi to be placed by hand and names repo's releases page.",
+ "repo": "rdpeake/nfsu2-apclient",
+ "version": "0.1.0",
+ "url": "",
+ "sha256": ""
+}
