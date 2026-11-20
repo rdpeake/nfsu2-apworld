@@ -1,0 +1,48 @@
+# The offline randomiser as a Windows exe that needs no Python.
+#
+# UNTESTED: written without access to a Windows runner. The build itself is
+# `python tools/build_offline.py --exe`, the same command
+# `tools/build_offline_exe.bat` runs locally, so the two cannot drift.
+#
+# Run it by hand (Actions > "Offline randomiser exe" > Run workflow) and
+# download the `nfsu2-offline-exe` artifact; on a tag push the exe is also
+# attached to that tag's release.
+name: Offline randomiser exe
+on:
+  workflow_dispatch:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  exe:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build
+        run: |
+          python -m pip install --upgrade pip pyinstaller
+          python tools/build_offline.py --exe
+      # The exe is windowed (no console on a double-click), so cmd does not
+      # wait for it on its own: `start /wait` does, and passes the exit code.
+      - name: Smoke test
+        shell: cmd
+        run: |
+          start /wait "" dist\nfsu2-offline.exe --help || exit /b 1
+          start /wait "" dist\nfsu2-offline.exe options || exit /b 1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nfsu2-offline-exe
+          path: |
+            dist/nfsu2-offline.exe
+            dist/README-OFFLINE.txt
+      - name: Attach to the release
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist/nfsu2-offline.exe
+            dist/README-OFFLINE.txt
