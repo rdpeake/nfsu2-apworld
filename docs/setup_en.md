@@ -73,6 +73,21 @@ Press **Connect**. The window waits until you connect, so you can correct the de
 Each seed gets its own save folder, so **start a new career profile** for a new seed. A career started under one seed
 cannot be loaded under another.
 
+## Hidden Shops and DVD Shoots
+
+These are the retail game's rules; the seed's logic follows them.
+
+- **Hidden shops**: a hidden shop is not on the map until you drive onto its marker, at or after the stage it opens
+  in. The performance shops of Stages 2, 4 and 5 are hidden, and so are the visual shops.
+- **Performance parts**: Tires, Brakes and Weight Reduction at every level, and Nitrous, Transmission and Turbo level 3,
+  go on sale only once the hidden performance shop for their level is found: Stage 2 for level 1, Stage 4 for level
+  2, Stage 5 for level 3. With *Performance Part Shuffle* on, these needs move to other parts; a hint for the check
+  says `Find hidden Stage S perf shop`.
+- **DVD shoots**: Stages 2 to 5 have 1, 2, 3 and 4 DVD shoots. A stage's finale opens, and the stage clears, only once
+  all its DVD shoots are done. Each DVD is offered once your car's visual rating reaches its stars: the last one of
+  Stages 2 to 5 needs 1, 3, 6 and 10 stars.
+- **Visual rating**: the visual points of the parts fitted to your car, divided by 500, at most 10 stars.
+
 ## Troubleshooting
 
 Messages from the setup step appear in a dialog. More detail is in the Launcher's log, `logs\Launcher_*.txt` in your

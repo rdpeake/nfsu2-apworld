@@ -431,6 +431,8 @@ def game_data() -> GameData:
         part_unlocks[position] = PartUnlock(position, int(p["id"]), upgrade_names[int(p["id"])], p["kind"], levels)
     unlock_by_id = {p.id: p for p in part_unlocks.values()}
 
+    shops = load_json("career_shops")["shops"]
+    hidden_shops = {hex_int(s["hash"]) for s in shops if s["is_hidden"]}
     perf = load_json("perf_groups")
     categories = {}
     parts = []
@@ -442,13 +444,14 @@ def game_data() -> GameData:
         for number in levels:
             cond = unlock.levels[number]
             assert cond.cond in ("always", "shop_open") or cond.counter is not None, f"perf {c['category']} {number}"
+            assert cond.cond != "shop_open" or cond.value in hidden_shops, f"perf {c['category']} {number}: shop not hidden"
         categories[c["category"]] = PerfCategory(c["category"], c["display"], unlock, levels)
         for p in c["catalogue"]:
             assert p.get("text"), f"perf_groups: catalogue part {p['id']} of category {c['category']} has no text"
             parts.append(PerfPart(int(p["id"]), c["category"], int(p["level"]), c["display"], p["text"], p["price"]))
     shop = Shop(
         unlocks=part_unlocks, unlock_by_id=unlock_by_id,
-        stage_by_hash={hex_int(s["hash"]): int(s["stage_index"]) for s in load_json("career_shops")["shops"]},
+        stage_by_hash={hex_int(s["hash"]): int(s["stage_index"]) for s in shops},
         perf=PerfCatalogue(categories, tuple(sorted(parts, key=lambda p: p.id)),
                            {int(level): int(stage) for level, stage in perf["first_stage_for_level"].items()}))
 

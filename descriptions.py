@@ -2,7 +2,8 @@
 
 `item_descriptions` / `location_descriptions` are one text per name for the
 whole game, so every sentence is true under every option combination.
-`hint_information` is per seed: it marks the checks the player can miss.
+`hint_information` is per seed: it marks the checks the player can miss, and
+the performance parts this seed puts behind a hidden shop.
 """
 
 from __future__ import annotations
@@ -10,7 +11,7 @@ from __future__ import annotations
 from typing import TYPE_CHECKING
 
 from . import ids
-from .gamedata import RACE_TYPE_DISPLAY, WinCounter, game_data
+from .gamedata import RACE_TYPE_DISPLAY, PartLevel, PerfPart, WinCounter, game_data
 
 if TYPE_CHECKING:
     from . import NFSU2World
@@ -51,6 +52,26 @@ def _item(term: ids.Name) -> str:
     return f"{game_data().cash_pickup_unit} credits times Cash Filler Multiplier."
 
 
+# A shop condition names a hidden performance shop (gamedata asserts it); one opens per stage.
+def _hidden_shop_stage(condition: PartLevel) -> int | None:
+    if condition.cond != "shop_open":
+        return None
+    return game_data().shop.stage_by_hash[condition.value]
+
+
+def _vanilla_condition(part: PerfPart) -> PartLevel:
+    return game_data().shop.perf.categories[part.category].unlock.levels[part.level]
+
+
+# A stage's finale waits for its required DVD shoots; they need the stage's top DVD's visual stars.
+def _dvd_note(stage: int) -> str:
+    stars = game_data().career.stages[stage].required_visual_rating
+    if not stars:
+        return ""
+    unit = "star" if stars == 1 else "stars"
+    return f" Needs Stage {stage}'s DVD shoots done first ({stars:g} visual {unit})."
+
+
 def _location(term: ids.Name) -> str:
     if term.kind == "part":
         part = term.part
@@ -59,14 +80,26 @@ def _location(term: ids.Name) -> str:
                 f"{part.price:,} credits")
         if term.slot is not None:
             head += f" while driving the car in garage slot {term.slot + 1}"
-        return head + "; the part arrives as its item, not from the purchase."
-    if term.kind in ("race", "finale"):
+        text = head + "; the part arrives as its item, not from the purchase."
+        shop_stage = _hidden_shop_stage(_vanilla_condition(part))
+        if shop_stage is not None:
+            text += (f" Without Performance Part Shuffle, needs the hidden Stage {shop_stage} "
+                     f"performance shop found first.")
+        return text
+    if term.kind == "race":
         return f"Win {_race(term)}."
+    if term.kind == "finale":
+        return f"Win {_race(term)}.{_dvd_note(term.stage)}"
     if term.kind == "sponsor_slot":
         return f"Win your {_ORDINAL[term.n]} sponsor race of Stage {term.stage}."
     if term.kind == "win":
         kind = "regular races" if term.word == WinCounter.REGULAR else "URL races"
-        return f"Win {term.n} {kind} at Stage {term.stage}."
+        text = f"Win {term.n} {kind} at Stage {term.stage}."
+        league = game_data().career.stages[term.stage].league
+        # Past the rungs, the next URL win is the finale's.
+        if term.word == WinCounter.URL and term.n > len(league.rungs):
+            text += _dvd_note(term.stage)
+        return text
     stage = game_data().career.grand_final.stage
     return (f"Win Stage {stage}'s grand final, which opens once Stage {stage}'s finale is won; "
             f"its win clears Stage {stage}.")
@@ -86,11 +119,24 @@ def location_descriptions() -> dict[str, str]:
 def hint_information(world: NFSU2World) -> dict[int, str]:
     """`Missable N%` (N the Stage Quota; `Missable` at 100%) on every check
     the player can miss, except a sponsor slot, which is missable in the
-    retail game too."""
+    retail game too; `Find hidden Stage S perf shop` on every performance part check
+    this seed's unlock table puts behind a hidden performance shop."""
     plan = world.plan
     table = ids.location_name_to_id()
-    text = (f"Missable {plan.context.options.stage_advance_races}%"
-            if not plan.context.options.every_race_required else "Missable")
+    missable = (f"Missable {plan.context.options.stage_advance_races}%"
+                if not plan.context.options.every_race_required else "Missable")
     sponsor = world.location_name_groups["Sponsor Wins"]
-    return {table[name]: text for name in [location.name for location in world.seed_locations if location.missable]
-            if name in table and name not in sponsor}
+    part_by_name = {term.name: term.part for term in ids.vocabulary(items=False) if term.kind == "part"}
+    out: dict[int, list[str]] = {}
+    for location in world.seed_locations:
+        if location.name not in table:
+            continue
+        notes = out.setdefault(table[location.name], [])
+        if location.missable and location.name not in sponsor:
+            notes.append(missable)
+        part = part_by_name.get(location.name)
+        if part is not None:
+            shop_stage = _hidden_shop_stage(plan.shuffles.perf_condition(game_data(), part.category, part.level))
+            if shop_stage is not None:
+                notes.append(f"Find hidden Stage {shop_stage} perf shop")
+    return {location_id: "; ".join(notes) for location_id, notes in out.items() if notes}
