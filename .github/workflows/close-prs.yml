@@ -15,8 +15,9 @@ jobs:
               owner: context.repo.owner, repo: context.repo.repo,
               issue_number: context.issue.number,
               body: [
-                "Thanks for this - but this repository is **generated**, so a",
-                "merged pull request would be overwritten by the next publish.",
+                "Thanks for this - but pull requests are closed here. data/ is",
+                "generated, so a change there is overwritten by the next publish;",
+                "code changes are by arrangement.",
                 "",
                 "**Please open an issue instead.** Corrections are genuinely",
                 "wanted; see CONTRIBUTING.md for what makes a good one.",
