@@ -21,7 +21,7 @@ The setup step downloads the game-side mod, `nfsu2_ap.asi`, from the
 world was built for. It also downloads [ThirteenAG's Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader)
 (`dinput8.dll`) if your game folder does not already have one. Both need an internet connection the first time.
 
-Only Windows is supported. Proton or Wine may work but is untested.
+Windows, or Wine: a full run under Wine reached the goal. Proton is untested.
 
 ## Installation
 
@@ -33,8 +33,8 @@ Other ASI mods (WidescreenFix, ExOpts and so on) can stay installed. An ASI load
 
 ## Generating a Game
 
-1. Create your options file (YAML) from the [player options page](/games/Need%20for%20Speed%20Underground%202/player-options),
-   or with *Generate Template Options* in the Archipelago Launcher.
+1. Create your options file (YAML): in the Archipelago Launcher, run *Generate Template Options*. It writes
+   `Need for Speed Underground 2.yaml` to Archipelago's `Players/Templates` folder; edit a copy of it.
 2. Generate the multiworld as usual. Your output includes an `.apnfsu2` patch file for your slot.
 
 ## Applying the Patch and Starting the Game

@@ -2,8 +2,8 @@
 
 ## Where is the options page?
 
-The [player options page for this game](../player-options) contains all the options you need to configure and export a
-config file.
+There is none on archipelago.gg. In the Archipelago Launcher, run *Generate Template Options*: it writes
+`Need for Speed Underground 2.yaml`, with every option, to Archipelago's `Players/Templates` folder.
 
 ## What does randomization do to this game?
 
