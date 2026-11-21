@@ -18,6 +18,7 @@ under the neutral package name `nfsu2_offline` with a stub `__init__.py`:
 - the `data/*.json` those modules load, which is `build_apworld.INCLUDE_DATA`
   less `mod_manifest.json` (the Archipelago mod's download pin, read by the
   installer's Archipelago path only).
+- the repository's `LICENSE`, at the archive root.
 
 The world's own `__init__.py`, which imports Archipelago, is never packaged, so
 it cannot run. Every module's imports are checked here (`ast`): each must be
@@ -151,7 +152,8 @@ def check_imports(name: str, source: str) -> list[str]:
 
 def files() -> dict[str, bytes]:
     """Archive path -> bytes, for everything the offline tool carries."""
-    out = {f"{PACKAGE}/__init__.py": INIT.encode(),
+    out = {"LICENSE": (ROOT / "LICENSE").read_bytes(),
+           f"{PACKAGE}/__init__.py": INIT.encode(),
            f"{PACKAGE}/career/__init__.py": (ROOT / "career" / "__init__.py").read_bytes()}
     problems = []
     for rel in MODULES:
