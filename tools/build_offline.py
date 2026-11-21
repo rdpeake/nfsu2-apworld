@@ -91,6 +91,9 @@ THE WINDOW
   nfsu2-offline.pyz   double-click it, or run `py nfsu2-offline.pyz`
                       (needs Python 3.10 or later from python.org).
 
+  Both are assets of the nfsu2-apworld release on GitHub. The exe is built
+  there by the "Offline randomiser exe" workflow (PyInstaller).
+
   1. Browse... to your game folder (the one holding SPEED2.EXE).
   2. Keep the random seed or type one; choose the options.
   3. Apply. The status pane says what was written, or why nothing was.

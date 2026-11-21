@@ -81,13 +81,13 @@ the output in a message box.
 
 From a checkout, `python3 tools/build_offline.py` builds `build\nfsu2-offline.pyz` and `build\README-OFFLINE.txt`.
 
-The exe is built by the repository's GitHub Actions workflow (`.github/workflows/offline-exe.yml`) with PyInstaller
-(`--onefile --windowed`). **It is untested**: it was written without a Windows machine to run it on. To test before
-pushing a release, use the `.pyz` (any Python 3.10 or later), or build the identical exe locally with
-`tools\build_offline_exe.bat` (Python 3.10 or later on `PATH`; it makes a venv under `build\`, installs PyInstaller there
-and writes `dist\nfsu2-offline.exe` and `dist\README-OFFLINE.txt`). On GitHub: **Actions > Offline randomiser exe > Run
-workflow**, then download the `nfsu2-offline-exe` artifact from the run; a tag push also attaches the exe and its README
-to that release.
+The exe on the release is built by the repository's GitHub Actions workflow (`.github/workflows/offline-exe.yml`) with
+PyInstaller (`--onefile --windowed`). The workflow runs only by hand (**Actions > Offline randomiser exe > Run
+workflow**) and never creates a release: with no tag it uploads the `nfsu2-offline-exe` artifact; with a release's tag it
+builds that tag and adds the exe and its README to that existing release. **The exe is untested**: it was written
+without a Windows machine to run it on. To test it first, use the `.pyz` (any Python 3.10 or later), or build the
+identical exe locally with `tools\build_offline_exe.bat` (Python 3.10 or later on `PATH`; it makes a venv under
+`build\`, installs PyInstaller there and writes `dist\nfsu2-offline.exe` and `dist\README-OFFLINE.txt`).
 
 ## Using the command line
 
