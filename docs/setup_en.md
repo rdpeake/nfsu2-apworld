@@ -86,7 +86,7 @@ These are the retail game's rules; the seed's logic follows them.
 - **DVD shoots**: Stages 2 to 5 have 1, 2, 3 and 4 DVD shoots. A stage's finale opens, and the stage clears, only once
   all its DVD shoots are done. Each DVD is offered once your car's visual rating reaches its stars: the last one of
   Stages 2 to 5 needs 1, 3, 6 and 10 stars.
-- **Visual rating**: the visual points of the parts fitted to your car, divided by 500, at most 10 stars.
+- **Visual rating**: the stars the shop screen shows for your car, from the visual parts fitted to it; at most 10.
 
 ## Troubleshooting
 
