@@ -32,7 +32,7 @@ seed name is derived from --seed and is in fact stable).
 
 SOFT: the spoiler's Playthrough section is NOT reproducible, even with a fixed
 PYTHONHASHSEED. The core's create_playthrough (BaseClasses.py ~1749-1757 in
-the 0.6.8 dev core) culls each sphere by iterating a `set` of Location objects,
+released 0.6.8) culls each sphere by iterating a `set` of Location objects,
 and Location has no __hash__, so iteration follows object addresses: when two
 locations are interchangeable, which one survives the cull varies run to run
 (measured: 1 of 147 runs, c24/s222). The multidata `spheres` - the unculled

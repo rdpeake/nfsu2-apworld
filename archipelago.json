@@ -1,6 +1,6 @@
 {
 	"game": "Need for Speed Underground 2",
-	"_minimum_ap_version": "The tested floor. It must be a released version (`git ls-remote --tags` is the check): an untagged main reports the next version, which no release can load - the world installs, reports success and never appears. Nothing here is known to need 0.6.7; it is the newest release and the one the world was measured on.",
+	"_minimum_ap_version": "The tested floor. It must be a released version (`git ls-remote --tags` is the check): an untagged main reports the next version, which no release can load - the world installs, reports success and never appears. Tested on 0.6.7 and 0.6.8 (packaged world: load, template, Generate, install; tracker_check). Nothing here is known to need 0.6.7.",
 	"minimum_ap_version": "0.6.7",
 	"world_version": "0.1.0",
 	"authors": ["rdpeake"]

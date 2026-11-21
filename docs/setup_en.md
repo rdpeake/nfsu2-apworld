@@ -14,7 +14,7 @@
   ```
   Get-FileHash SPEED2.EXE -Algorithm SHA256
   ```
-- [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases/latest) 0.6.7 or later.
+- [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases/latest) 0.6.7 or later (tested: 0.6.7, 0.6.8).
 - The `nfsu2.apworld` file for this world.
 The setup step downloads the game-side mod, `nfsu2_ap.asi`, from the
 [nfsu2-apclient releases](https://github.com/rdpeake/nfsu2-apclient/releases) and checks it against the version this
