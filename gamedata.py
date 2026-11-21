@@ -25,7 +25,6 @@ RACE_TYPE_DISPLAY = {"CIRCUIT": "Circuit", "SPRINT": "Sprint", "STREETX": "Stree
 # A counter array holds this many wins: a threshold above it never holds.
 COUNTER_CAP = {WinCounter.REGULAR: 35, WinCounter.SPONSOR: 4, WinCounter.URL: 10}
 N_GARAGE_SLOTS = 5
-VISUAL_POINTS_PER_STAR = 500
 
 # The game gathers one offer group's candidates into a list this long with no bound check: one more crashes it.
 CANDIDATE_LIST_SIZE = 32
@@ -310,6 +309,23 @@ class ShowcaseOffer:
     reward_ids: tuple[int, ...]
 
 
+@dataclass(frozen=True)
+class VisualRating:
+    # (stars, points) corners, ascending: the game's star rating is piecewise linear between them.
+    bands: tuple[tuple[int, int], ...]
+
+    def stars(self, points: int) -> float:
+        top_stars, top_points = self.bands[-1]
+        if points >= top_points:
+            return float(top_stars)
+        for (low_stars, low_points), (high_stars, high_points) in zip(self.bands, self.bands[1:]):
+            if low_points <= points <= high_points:
+                width = high_points - low_points
+                fraction = (points - low_points) / width if width else 0.0
+                return low_stars + (high_stars - low_stars) * fraction
+        return 0.0
+
+
 @dataclass(frozen=True, eq=False)
 class GameData:
     # Every career event by index: the races and the prologue's two story events.
@@ -321,6 +337,7 @@ class GameData:
     shop: Shop
     showcase_offers: dict[int, ShowcaseOffer]
     cash_pickup_unit: int
+    visual_rating: VisualRating
 
 
 @lru_cache(maxsize=None)
@@ -469,4 +486,6 @@ def game_data() -> GameData:
                     types=tuple(name for _, name in race_types)),
         career=career, map=CityMap(tuple(regions.values()), regions[int(doc["start_region"])], edges),
         cars=Cars(tuple(car_unlocks), suv_stage_unlocks, suv_stage), shop=shop, showcase_offers=offers,
-        cash_pickup_unit=int(round(sum(amounts) / len(amounts) / 50.0)) * 50)
+        cash_pickup_unit=int(round(sum(amounts) / len(amounts) / 50.0)) * 50,
+        visual_rating=VisualRating(tuple((int(b["stars"]), int(b["points"]))
+                                         for b in load_json("visual_rating_bands")["bands"])))

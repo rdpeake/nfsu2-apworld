@@ -10,7 +10,7 @@ from .. import ids
 from ..bundle import OFFER_EMPTY, OFFER_REWARD_PERF, REWARD_REGULAR, REWARD_SPONSOR, REWARD_URL, STATS_STAGE_RAMP
 from ..gamedata import (CANDIDATE_LIST_SIZE, CATEGORY_NAMES, CATEGORY_SUV, COUNTER_CAP, N_GARAGE_SLOTS,
                         PLAIN_CATEGORY_BY_TYPE, RACE_TYPE_DISPLAY, SPONSOR_OFFER_CATEGORY_BY_TYPE,
-                        VISUAL_POINTS_PER_STAR, Career, GameData, League, LeagueRace, PartLevel, Race, WinCounter,
+                        Career, GameData, League, LeagueRace, PartLevel, Race, WinCounter,
                         game_data)
 from .model import (CareerOptions, CareerPlan, ConditionSourceByLevel, FreeCheck, Leagues, PerfParts, Placement,
                     PlanContext, PlanError, RaceIndex, RaceTerms, Shuffles, SponsorOffer, SponsorSlot,
@@ -603,12 +603,12 @@ def cosmetic_pools(data: GameData) -> dict[str, list[tuple[int, int]]]:
 
 
 def stages_short_of_visual_rating(context: PlanContext, requirements: Mapping[int, StageRequirements],
-                                  conditions: ConditionSourceByLevel) -> list[tuple[int, int, float]]:
+                                  conditions: ConditionSourceByLevel) -> list[tuple[int, float, float]]:
     out = []
     for stage in context.data.career.stages:
-        need = stage.required_visual_rating * VISUAL_POINTS_PER_STAR
+        need = stage.required_visual_rating
         if need:
-            have = visual_points(context, requirements, conditions, stage.number)
+            have = context.data.visual_rating.stars(visual_points(context, requirements, conditions, stage.number))
             if have < need:
                 out.append((stage.number, have, need))
     return out

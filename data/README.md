@@ -11,5 +11,8 @@ an issue instead.
 If a number here looks wrong, it is worth checking - but check it against the
 bundle, not against a wiki.
 
+`visual_rating_bands.json` is read out of `SPEED2.EXE` instead: the table the game
+turns fitted visual points into its star rating with.
+
 `mod_manifest.json` is the one exception: it is hand-maintained, holds no game
 data, and names where the game-side mod is published for `installer.py`.

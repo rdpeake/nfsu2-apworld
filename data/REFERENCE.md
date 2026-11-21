@@ -45,3 +45,7 @@ url_wins (10).
 Offer groups (32 candidates each, a 33rd crashes the game): 0-4 plain circuit,
 drag, drift, sprint, street X (reward 3, not SUV-only); 5 SUV-only; 6-10 the
 sponsor ones (reward 1).
+
+Star rating, read from `SPEED2.EXE` (`visual_rating_bands.json`): 11 corners at 0x007FA238, stride 8,
+`{s32 stars, s32 points}`. The rating of the fitted visual points P is the first band with
+`points[i-1] <= P <= points[i]`, linear between its corners; `points[10]` or more gives `stars[10]`.

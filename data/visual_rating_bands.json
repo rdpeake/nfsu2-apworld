@@ -1,0 +1,52 @@
+{
+ "source": "SPEED2.EXE",
+ "address": "0x007FA238",
+ "stride": 8,
+ "count": 11,
+ "bands": [
+  {
+   "stars": 0,
+   "points": 0
+  },
+  {
+   "stars": 1,
+   "points": 500
+  },
+  {
+   "stars": 2,
+   "points": 1000
+  },
+  {
+   "stars": 3,
+   "points": 1500
+  },
+  {
+   "stars": 4,
+   "points": 2000
+  },
+  {
+   "stars": 5,
+   "points": 2500
+  },
+  {
+   "stars": 6,
+   "points": 3000
+  },
+  {
+   "stars": 7,
+   "points": 3500
+  },
+  {
+   "stars": 8,
+   "points": 4000
+  },
+  {
+   "stars": 9,
+   "points": 4500
+  },
+  {
+   "stars": 10,
+   "points": 5000
+  }
+ ]
+}

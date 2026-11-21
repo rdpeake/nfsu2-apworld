@@ -27,7 +27,7 @@ INCLUDE_DATA = ["career_events.json", "career_stages.json", "ids.json",
                 "mod_manifest.json", "regions.json", "part_unlocks.json",
                 "perf_groups.json", "money_pickups.json", "items.json",
                 "sponsors.json", "career_shops.json", "showcase_offers.json",
-                "showcases.json",
+                "showcases.json", "visual_rating_bands.json",
                 # read by the PopTracker pack's sync, not by generation
                 "neighbourhoods.json"]
 

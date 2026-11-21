@@ -242,7 +242,7 @@ def check_shuffles(data, b, plan, edits, out: bytes, checks: Checks,
         layout = (plan.context, plan.requirements, shuffles.cosmetic_condition_source_by_level)
         checks.ok(not parts_module.stages_short_of_visual_rating(*layout),
                   f"seed {seed}: every stage's required DVDs stay reachable "
-                  f"({[parts_module.visual_points(*layout, s) for s in (2, 3, 4, 5)]})")
+                  f"({[data.visual_rating.stars(parts_module.visual_points(*layout, s)) for s in (2, 3, 4, 5)]})")
     if not plan.context.options.shuffles_on:
         extra = {"car_names", "name_offset"} & set(edits["car_unlocks"]) \
             or "conditions" in edits["part_unlocks"] or "showcase_offers" in edits
@@ -536,7 +536,7 @@ def invariant_problems(data, plan) -> dict[str, list[str]]:
 
     for stage, have, need in planner.stages_short_of_visual_rating(plan.context, plan.requirements,
                                                                   plan.shuffles.cosmetic_condition_source_by_level):
-        problem("required DVDs", f"stage {stage}'s required DVDs need {need} visual points and get {have}")
+        problem("required DVDs", f"stage {stage}'s required DVDs need {need:g} stars and get {have:.2f}")
 
     caps = {**COUNTER_CAP, WinCounter.SPONSOR: career.sponsor_race_slots}
     for stage, requirements in plan.requirements.items():
@@ -691,6 +691,24 @@ def real_bundle(career, b, path: Path, checks: Checks) -> None:
         check_league(data, b, plan, out, checks, 7)
 
 
+# Fitted points (part_unlocks.json visual_rating_points) and the stars the game showed for them.
+STAR_OBSERVATIONS = (
+    (0, 0.0),        # no visual part fitted
+    (50, 0.10),      # Underglow Neon RED alone
+    (275, 0.55),     # HUD, underglow, nitrous purge, trunk audio level 1
+    (500, 1.00),     # the stage-2 set: HUD, tint, underglow, lights, exhaust, rim, skirt, gloss, decal
+    (1940, 3.88),    # the stage-5 set before graphics, bought one by one from none
+)
+
+
+def visual_rating_observations(data, checks: Checks) -> None:
+    for points, shown in STAR_OBSERVATIONS:
+        got = data.visual_rating.stars(points)
+        checks.ok(abs(got - shown) < 0.005, f"{points} visual points: {got:.2f} stars, the game showed {shown:.2f}")
+    top_stars, top_points = data.visual_rating.bands[-1]
+    checks.ok(data.visual_rating.stars(top_points + 10000) == top_stars, f"past {top_points} points: {top_stars} stars")
+
+
 def main() -> int:
     args = sys.argv[1:]
     sample_seed = SAMPLE_SEED
@@ -717,6 +735,8 @@ def main() -> int:
     loaded = sorted(n for n in sys.modules if n.split(".")[0] in ARCHIPELAGO)
     checks.ok(not loaded, f"no Archipelago module loaded {loaded or ''}")
 
+    print("\nvisual rating")
+    visual_rating_observations(data, checks)
     print("\noptions")
     try:
         career.CareerOptions(race_order="sideways")
