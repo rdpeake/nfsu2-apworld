@@ -24,7 +24,8 @@
 
 - **ASI mods** (WidescreenFix, ExtraOptions and so on) can stay installed. An ASI loader you already have is never
   replaced.
-- **ExtraOptions**: keep `UnlockAllThings` off and do not press F5.
+- **ExtraOptions**: keep `[Gameplay] UnlockAllThings = 0` and do not press its `[Hotkeys]` key (F5). It puts every
+  part on sale in the career; the mod switches it off anyway.
 - **Career mods**: refused (see Troubleshooting).
 
 ## 1. Download the apworld
