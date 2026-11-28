@@ -2,108 +2,189 @@
 
 ## Required Software
 
-- Need for Speed Underground 2 for Windows, with the **retail 2005-03-09 `SPEED2.EXE`**:
-  - size 4,800,512 bytes
-  - SHA-256 `f9dd86c054878ce6276beb07c1fd61874f7a1e4bf1f241b084c65b73e24168a7`
+- **Need for Speed Underground 2** for Windows, with the **retail 2005-03-09 `SPEED2.EXE`**:
+  - size 4,800,512 bytes;
+  - SHA-256 `f9dd86c054878ce6276beb07c1fd61874f7a1e4bf1f241b084c65b73e24168a7`;
+  - the 4GB-patched (Large Address Aware) exe is accepted too. Any other build is refused.
 
-  The same exe made Large Address Aware (the "4GB patch") is accepted too; it changes only two header fields. Any
-  other build is refused, including other releases, no-CD executables and executables edited by another mod. To
-  check yours, run this in PowerShell from the game folder (a 4GB-patched exe shows another hash, and is still
-  accepted):
+  To check yours, run this in PowerShell in the game folder (a 4GB-patched exe shows another hash):
 
   ```
   Get-FileHash SPEED2.EXE -Algorithm SHA256
   ```
-- [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases/latest) 0.6.7 or later (tested: 0.6.7, 0.6.8).
-- The `nfsu2.apworld` file for this world.
-The setup step downloads the game-side mod, `nfsu2_ap.asi`, from the
-[nfsu2-apclient releases](https://github.com/rdpeake/nfsu2-apclient/releases) and checks it against the version this
-world was built for. It also downloads [ThirteenAG's Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader)
-(`dinput8.dll`) if your game folder does not already have one. Both need an internet connection the first time.
+- **[Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases/latest)** 0.6.7 or later (tested: 0.6.7,
+  0.6.8).
+- **`nfsu2.apworld`**, from the [nfsu2-apworld release page](https://github.com/rdpeake/nfsu2-apworld/releases/latest).
+- **An internet connection** the first time you open a patch: the setup downloads the game-side mod, `nfsu2_ap.asi`
+  ([nfsu2-apclient releases](https://github.com/rdpeake/nfsu2-apclient/releases)), and
+  [ThirteenAG's Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader) (`dinput8.dll`) if the game
+  folder has no loader.
 
-Windows, or Wine: a full run under Wine reached the goal. Proton is untested.
+**Other mods**:
 
-## Installation
+- **ASI mods** (WidescreenFix, ExtraOptions and so on) can stay installed. An ASI loader you already have is never
+  replaced.
+- **ExtraOptions**: keep `UnlockAllThings` off and do not press F5.
+- **Career mods**: refused (see Troubleshooting).
 
-1. Install Archipelago, then double-click `nfsu2.apworld` (or copy it into Archipelago's `custom_worlds` folder).
+## 1. Download the apworld
 
-The mod is installed the first time you apply a patch (see below).
+1. Open the [nfsu2-apworld release page](https://github.com/rdpeake/nfsu2-apworld/releases/latest).
+2. Under **Assets**, download `nfsu2.apworld`.
 
-Other ASI mods (WidescreenFix, ExOpts and so on) can stay installed. An ASI loader you already have is never replaced.
+## 2. Install it
 
-## Generating a Game
+1. Install Archipelago.
+2. Double-click `nfsu2.apworld`, or in the Archipelago Launcher click **Install APWorld** and choose it.
+3. You should see "Installed APWorld from ...". Close and reopen the Launcher.
 
-1. Create your options file (YAML): in the Archipelago Launcher, run *Generate Template Options*. It writes
-   `Need for Speed Underground 2.yaml` to Archipelago's `Players/Templates` folder; edit a copy of it.
-2. Generate the multiworld as usual. Your output includes an `.apnfsu2` patch file for your slot.
+The game-side mod is installed later, when you open a patch (step 6).
 
-## Applying the Patch and Starting the Game
+## 3. Options and generating
 
-1. Open the Archipelago Launcher, click **Open Patch** and choose your `.apnfsu2` file.
-2. The first time, you are asked for your game folder (the one holding `SPEED2.EXE`). The answer is saved in
-   Archipelago's `host.yaml` as `nfsu2_options: game_folder:`; edit it there if you move the game.
-3. The setup checks your `SPEED2.EXE`, installs the ASI loader if needed, builds this seed's copy of the career data
-   next to the game's own (`GLOBAL\GLOBALB_AP_*`), writes your server and slot into
-   `scripts\nfsu2_ap.ini`, and then **starts the game**. No window appears unless something is wrong.
+1. In the Launcher, click **Generate Template Options**. It writes `Need for Speed Underground 2.yaml` to
+   `Players\Templates` in your Archipelago folder (**Browse Files** in the Launcher opens that folder).
+2. Copy the file to `Players\`, for example as `Players\YourName.yaml`.
+3. Edit the copy: set `name:` to your slot name (16 characters at most), and the options. Each option's comment says
+   what its values do; the [game page](<en_Need for Speed Underground 2.md>) explains the checks.
+4. Put the other players' yaml files in `Players\` too.
+5. In the Launcher, click **Generate**. A console window runs and ends with "Done. Enjoy. Total Time: ...".
 
-Do this every time you want to play the seed; it is quick when nothing has changed. The setup never modifies a file the
-game shipped with, and applying a patch never deletes anything: each seed's copy stays beside the others.
+## 4. Find your patch file
 
-## Cleaning Up Old Seeds
+1. Open `output\` in your Archipelago folder. Generate wrote `AP_<seed>.zip` there.
+2. Open the zip. Your patch is `AP_<seed>_P<n>_<slot name>.apnfsu2`.
+3. Extract it, for example to your Downloads folder. Each player gets their own `.apnfsu2`.
 
-Each seed's copy of the career data is 8 to 25 MB. To reclaim the space, run **NFSU2 Clean Up Old Seeds** from the
-Archipelago Launcher. It lists the seeds with files in `GLOBAL`, keeps every seed that has a save folder (a folder
-named after your slot and the seed, under the game's `SAVE` folder or `%LOCALAPPDATA%`), and asks before deleting the
-rest. Applying a removed seed's patch again rebuilds its copy.
+## 5. Host the room
 
-## Connecting
+Choose one.
 
-Before the game window opens, a small **login window** appears, filled in from `scripts\nfsu2_ap.ini`:
+**On your own computer:**
 
-- **Host**: the server address and port, for example `archipelago.gg:38281`. It is filled in for you when the patch
-  knows the room's address; otherwise type it.
-- **Slot**: your slot name.
-- **Password**: the room password, if any.
+1. In the Launcher, click **Host** and choose `output\AP_<seed>.zip`.
+2. The server window says `Hosting game at <address>:38281`.
+3. The address to type: `localhost:38281` on the same computer; `<address>:38281` on other computers.
+4. Keep the window open while you play.
 
-The seed, its copy of the career data and its save folder come from the room once connected.
+**On archipelago.gg:**
 
-Press **Connect**. The window waits until you connect, so you can correct the details and press Connect again.
-*Play unmodified* starts the game **without** the randomizer; *Quit* closes the game.
+1. Open [archipelago.gg/uploads](https://archipelago.gg/uploads) and upload `output\AP_<seed>.zip`.
+2. Click **Create New Room**.
+3. The room page says `/connect archipelago.gg:<port>`. The address to type: `archipelago.gg:<port>`.
+4. On the room page, **Download Patch File...** beside your slot. Use this `.apnfsu2` in step 6: it carries the
+   room's address.
 
-Each seed gets its own save folder, so **start a new career profile** for a new seed. A career started under one seed
-cannot be loaded under another.
+## 6. Open the patch
 
-## Hidden Shops and DVD Shoots
+1. In the Launcher, click **Open Patch** and choose your `.apnfsu2`.
+2. If the game is not in `C:\Program Files (x86)\EA GAMES\Need for Speed Underground 2`, a folder picker asks for it
+   the first time: "Select Need for Speed Underground 2 install folder". Choose the folder holding `SPEED2.EXE`. It is
+   saved in Archipelago's `host.yaml` as `nfsu2_options: game_folder:`; edit it there if you move the game.
+3. The setup installs, in the game folder:
+   - `dinput8.dll`, the ASI loader, with its licence in `NFSU2-AP-Licenses\`, if the folder has no loader;
+   - `scripts\nfsu2_ap.asi`, the game-side mod. An `nfsu2_ap.asi` that is not the build this apworld pins is replaced;
+   - `scripts\nfsu2_ap.ini`, with your slot, and the room's address when the patch carries it;
+   - `GLOBAL\GLOBALB_AP_<8 hex>.LZC` / `.BUN` / `.APUNLOCK`, this seed's copy of the career data. The game's own files
+     are never changed.
+4. It then starts the game. No dialog appears unless something is wrong.
 
-These are the retail game's rules; the seed's logic follows them.
+## 7. The login window
 
-- **Hidden shops**: a hidden shop is not on the map until you drive onto its marker, at or after the stage it opens
-  in. The performance shops of Stages 2, 4 and 5 are hidden, and so are the visual shops.
-- **Performance parts**: Tires, Brakes and Weight Reduction at every level, and Nitrous, Transmission and Turbo level 3,
-  go on sale only once the hidden performance shop for their level is found: Stage 2 for level 1, Stage 4 for level
-  2, Stage 5 for level 3. With *Performance Part Shuffle* on, these needs move to other parts; a hint for the check
-  says `Find hidden Stage S perf shop`.
-- **DVD shoots**: Stages 2 to 5 have 1, 2, 3 and 4 DVD shoots. A stage's finale opens, and the stage clears, only once
-  all its DVD shoots are done. Each DVD is offered once your car's visual rating reaches its stars: the last one of
-  Stages 2 to 5 needs 1, 3, 6 and 10 stars.
-- **Visual rating**: the stars the shop screen shows for your car, from the visual parts fitted to it; at most 10.
+Before the game window opens, a small login window appears.
+
+1. **Host**: shows `archipelago.gg:38281` unless the patch carried the room's address or you connected before.
+   Replace it with your room's address from step 5.
+2. **Slot**: your slot name, filled in from the patch.
+3. **Password**: the room password, if any. It is never saved.
+4. Press **Connect**. You should see `Connected to <host> as <slot>`, then the game starts.
+
+- **Wrong details**: correct them and press Connect again; the window waits.
+- **Play unmodified**: starts the game **without** the randomizer.
+- **Quit**: closes the game.
+
+Once the game runs, the window becomes a status panel; it can be hidden.
+
+## 8. Start a new career
+
+1. On the title screen choose **Career**, then **Start New Career**, and create a profile. Each seed needs its own
+   profile; a career from another seed cannot be loaded.
+2. The status panel shows "Races unlocked N/M    Checks sent 0/L    Items received K":
+   - **N**: the races your starting items open, at least `starting_races` (default 5);
+   - **K**: your starting items.
+3. **Starting races**: the seed picks them from its earliest stages. Other locked races open as their items arrive.
+
+- **Banners**: an item that arrives while the game is connected shows on the HUD banner in free roam. Starting items,
+  and items that arrived while the game was not connected, show none; the panel counts them.
+- **Saves**: in `SAVE\<slot>_<8 hex>\` in the game folder.
+- **"Unable to contact satellite"** on the HUD is the game's GPS text, not the Archipelago connection.
+
+## 9. Tracker (optional)
+
+**PopTracker:**
+
+1. Install [PopTracker](https://github.com/black-sliver/PopTracker/releases) 0.32 or newer.
+2. Download the pack's zip from the [nfsu2-poptracker release page](https://github.com/rdpeake/nfsu2-poptracker/releases/latest).
+3. Put the zip, not extracted, in PopTracker's `packs` folder.
+4. Start PopTracker, load **Need for Speed: Underground 2 (Archipelago)**, variant **Map tracker (Archipelago)**.
+5. Click **AP** in the toolbar and enter the room's address, your slot name and the password, if any.
+
+The pack's [README](https://github.com/rdpeake/nfsu2-poptracker#readme) says what each tab shows.
+
+**Universal Tracker**: install its apworld
+([Universal Tracker releases](https://github.com/FarisTheAncient/Archipelago/releases)) beside `nfsu2.apworld`, run
+**Universal Tracker** from the Launcher and connect. It needs the same `nfsu2.apworld` version as the room, and says so
+when they differ.
+
+Tracker authors: [slot data for trackers](tracker_en.md).
+
+## 10. Coming back to the same seed
+
+1. **Room**:
+   - own computer: **Host** the same `AP_<seed>.zip`. Progress is kept in `AP_<seed>.apsave` beside it.
+   - archipelago.gg: open the room page; the room starts again. The port can change: use the one the page shows.
+2. **Game**: **Open Patch** with the same `.apnfsu2` (quick when nothing changed), or start `SPEED2.EXE` yourself.
+3. **Login window**: it holds the host and slot that last connected. Check the port, enter the password, press
+   **Connect**.
+4. **Career**: load your profile for this seed. Do not start a new one.
+5. **Tracker**: connect it again.
+
+## Cleaning up old seeds
+
+Each seed's copy of the career data is about 16 MB on a stock install. To reclaim the space:
+
+1. In the Launcher, run **NFSU2 Clean Up Old Seeds**.
+2. It lists the seeds with files in `GLOBAL`, keeps every seed that has a save folder (under the game's `SAVE` folder
+   or `%LOCALAPPDATA%`), and asks before deleting the rest.
+
+Opening a removed seed's patch again rebuilds its copy.
 
 ## Troubleshooting
 
-Messages from the setup step appear in a dialog. More detail is in the Launcher's log, `logs\Launcher_*.txt` in your
-Archipelago folder. The mod writes its own log, `scripts\nfsu2_ap.log`, next to the `.asi`.
+- **Setup messages**: in a dialog. Detail: the Launcher's log, `logs\Launcher_*.txt` in your Archipelago folder.
+- **Mod log**: `scripts\nfsu2_ap.log` in the game folder.
+
+Setup:
 
 - **"NFSU2 install not found"**: the game folder was not chosen. Set `nfsu2_options: game_folder:` in `host.yaml` and
-  apply the patch again.
+  open the patch again.
 - **"No SPEED2.EXE in ..."**: the game folder setting points at the wrong folder.
-- **"... is not the build this mod was made for, so nothing was installed."**: your executable is not the supported
+- **"No GLOBAL folder in ..."** / **"Neither GLOBALB.LZC nor GLOBALB.BUN is in ..."**: the game folder is wrong or the
+  install is incomplete.
+- **"... is not the build this mod was made for, so nothing was installed."**: your `SPEED2.EXE` is not the supported
   build (see Required Software). Nothing was changed.
-- **"The Archipelago mod is not installed."**: the mod could not be downloaded. Download `nfsu2_ap.asi` from the
-  [nfsu2-apclient releases](https://github.com/rdpeake/nfsu2-apclient/releases), put it in `<game folder>\scripts\`
-  and apply the patch again. The game is not started in this state, because it would run an ordinary career.
 - **"Could not download ..."**: the ASI loader or the mod could not be downloaded. Check your connection and try again.
+- **"... failed its integrity check, so nothing was installed."**: the downloaded `nfsu2_ap.asi` or loader is not the
+  pinned build. Try again; if it persists, report it.
+- **A refusal naming a table, section or record**: another mod changed the career data. Restore the game's own
+  `GLOBAL\GlobalB.lzc` and `GLOBAL\GLOBALB.BUN`.
 - **"... is missing ..., so it was generated by a world too old or too new for this installer."**: the patch and your
   installed `nfsu2.apworld` are different versions. Use the apworld the seed was generated with.
 - **"NFSU2 setup failed"**: a bug in the world, not in your install. Please report it with the Launcher log.
-- **The game starts but nothing is randomized**: you pressed *Play unmodified*. Check
-  `scripts\nfsu2_ap.log`, then apply the patch again and press Connect.
+
+Game:
+
+- **"Cannot find GLOBALB_AP_... , did you apply the patch?"** in the login window: this seed's copy is missing. Open
+  the patch (step 6); the window goes on once the files are there.
+- **The game starts but nothing is randomized**: you pressed *Play unmodified*. Check `scripts\nfsu2_ap.log`, then
+  start the game again and press Connect.
