@@ -224,9 +224,10 @@ class CircuitRaceLaps(career_option("circuit_race_laps")):
 # VANILLA: start_order - starting races come from the earliest stages of a fixed 0..5 order; revisit when start_order is randomized.
 class StartingRaces(career_option("starting_races")):
     """
-    Races open at the start, from the earliest stages: at least this many, as
-    a group item can open several. With stage_exit_checks: missable or
-    per_race_checks: false, every Stage 0 race is open too.
+    Races open at the start, picked from the races reachable in the earliest
+    stages: at least this many, as a group item can open several. With
+    stage_exit_checks: missable or per_race_checks: false, every Stage 0 race
+    is open too.
     """
 
     display_name = "Starting Races"

@@ -112,7 +112,8 @@ Once the game runs, the window becomes a status panel; it can be hidden.
 2. The status panel shows "Races unlocked N/M    Checks sent 0/L    Items received K":
    - **N**: the races your starting items open, at least `starting_races` (default 5);
    - **K**: your starting items.
-3. **Starting races**: the seed picks them from its earliest stages. Other locked races open as their items arrive.
+3. **Starting races**: the seed picks them from the races reachable in its earliest stages. Other locked races open as
+   their items arrive.
 
 - **Banners**: an item that arrives while the game is connected shows on the HUD banner in free roam. Starting items,
   and items that arrived while the game was not connected, show none; the panel counts them.
