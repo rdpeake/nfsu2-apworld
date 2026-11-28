@@ -49,7 +49,7 @@ def _item(term: ids.Name) -> str:
     if term.kind == "sponsor_slot":
         return (f"One more of Stage {term.stage}'s sponsor races, whichever "
                 f"sponsor you sign.")
-    return f"{game_data().cash_pickup_unit} credits times Cash Filler Multiplier."
+    return f"{game_data().cash_pickup_unit} credits times cash_filler_multiplier."
 
 
 # A shop condition names a hidden performance shop (gamedata asserts it); one opens per stage.
@@ -83,7 +83,7 @@ def _location(term: ids.Name) -> str:
         text = head + "; the part arrives as its item, not from the purchase."
         shop_stage = _hidden_shop_stage(_vanilla_condition(part))
         if shop_stage is not None:
-            text += (f" Without Performance Part Shuffle, needs the hidden Stage {shop_stage} "
+            text += (f" With perf_part_shuffle off, needs the hidden Stage {shop_stage} "
                      f"performance shop found first.")
         return text
     if term.kind == "race":
@@ -93,8 +93,9 @@ def _location(term: ids.Name) -> str:
     if term.kind == "sponsor_slot":
         return f"Win your {_ORDINAL[term.n]} sponsor race of Stage {term.stage}."
     if term.kind == "win":
-        kind = "regular races" if term.word == WinCounter.REGULAR else "URL races"
-        text = f"Win {term.n} {kind} at Stage {term.stage}."
+        kind = "regular race" if term.word == WinCounter.REGULAR else "URL race"
+        plural = "" if term.n == 1 else "s"
+        text = f"Win {term.n} {kind}{plural} at Stage {term.stage}."
         league = game_data().career.stages[term.stage].league
         # Past the rungs, the next URL win is the finale's.
         if term.word == WinCounter.URL and term.n > len(league.rungs):
