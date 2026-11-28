@@ -3,31 +3,32 @@
 An **Archipelago** world for *Need for Speed: Underground 2*. MIT licensed,
 matching Archipelago's core.
 
-Races move between career stages and are unlocked by items, and each race won
-is a check; options add sponsor, win-count, hidden-race and performance-part
-checks, rebuild the URL leagues, and shuffle cars and part unlocks. An offline
-randomiser plays the same careers without a multiworld.
+Races move between career stages and are unlocked by items. Each race won and
+each win count is a check; options set sponsor, hidden-race and
+performance-part checks, rebuild the URL leagues, and shuffle cars and part
+unlocks. An offline randomiser plays the same careers without a multiworld.
 
+- **Download**: [release page](https://github.com/rdpeake/nfsu2-apworld/releases/latest)
+- [Setup guide](docs/setup_en.md): from download to a connected game
 - [Game page](<docs/en_Need for Speed Underground 2.md>): what is randomised, the goal, the checks
-- [Setup guide](docs/setup_en.md): installing, applying a patch, connecting
 - [Offline randomiser](docs/offline_en.md)
-- [Tracker data](docs/tracker_en.md): the slot data a tracker reads
+- **Tracker**: the [PopTracker pack](https://github.com/rdpeake/nfsu2-poptracker/releases/latest);
+  [slot data](docs/tracker_en.md) for tracker authors
 - [Contributing](CONTRIBUTING.md)
 
 The game side is a separate mod, [nfsu2-apclient](https://github.com/rdpeake/nfsu2-apclient),
 built on the reverse engineering in [nfsu2-reference](https://github.com/rdpeake/nfsu2-reference).
-Applying a `.apnfsu2` (*Open Patch* in the Archipelago Launcher) builds the
-seed's copy of the career bundle from your own game files and starts the game;
-the patch holds instructions, never game bytes.
+Opening a `.apnfsu2` (*Open Patch* in the Archipelago Launcher) builds the
+seed's copy of the career bundle from your own game files and starts the game.
+The patch holds instructions, never game bytes.
 
 ## Known issues
 
-- **Buying a performance part can be save-scummed.** The purchase sends its
-  check straight away, but the money only leaves the career in memory: quit
-  without saving and the next load has the cash back. The item still goes
-  where the seed put it. Feedback on which fix you would want is welcome:
-  hold the check until the next save, force a save after a purchase, or
-  charge on load for a part the save has not paid for.
+- **Part purchase save-scum**: the check sends at once; quit without saving
+  and the cash returns. Fix options (open an issue with your preference):
+  - hold the check until the next save;
+  - force a save after a purchase;
+  - charge on load for a part the save has not paid for.
 
 ## Acknowledgements
 

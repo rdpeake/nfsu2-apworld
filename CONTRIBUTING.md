@@ -1,9 +1,8 @@
 # Contributing
 
 **Please open an issue, not a pull request.** Pull requests are closed
-automatically, because `data/` is generated and published from the
-maintainer's extraction tools. Code changes are welcome by arrangement: open
-an issue first so the shape can be agreed.
+automatically: `data/` is generated. Code changes are welcome by arrangement:
+open an issue first so the shape can be agreed.
 
 A useful issue says:
 
@@ -59,16 +58,20 @@ patched, report = apply_patch(bundle_bytes, bundle_edits(plan))
 ```
 
 `CareerOptions` takes the keys and defaults `options.py` declares.
-`pin_order_safe` is the one field no player sets: `offline.py` turns it on.
-A shared map pin starts its lowest-index race first, so it keeps every race
-that ends a stage the highest index of its stage on its pin; the
-Archipelago client has a chooser instead.
 
-The shuffles (`car_shuffle`, `perf_part_shuffle`, `cosmetic_shuffle`) draw
-after everything else, so turning one on moves no race, and a shuffle that is
-off adds nothing to the patch. A cosmetic layout is redrawn until every stage's
-required DVDs stay reachable: `career/planner.visual_points` is a lower bound on the
-visual rating one car can carry at each stage.
+- **`pin_order_safe`**: offline only (`offline.py` turns it on); a race that
+  ends a stage is last on its shared pin. The Archipelago client has a chooser
+  instead.
+- **Shuffles** (`car_shuffle`, `perf_part_shuffle`, `cosmetic_shuffle`): draw
+  last, so turning one on moves no race; off adds nothing to the patch.
+- **Cosmetic layouts**: redrawn until every stage's required DVDs stay
+  reachable; `career/planner.visual_points` is a lower bound on the visual
+  rating one car can carry at each stage.
+
+## Building
+
+- `python3 build_apworld.py`: `build/nfsu2.apworld`.
+- `python3 tools/build_offline.py`: `build/nfsu2-offline.pyz`, `build/README-OFFLINE.txt`.
 
 ## Checks
 

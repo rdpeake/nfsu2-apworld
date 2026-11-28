@@ -1,15 +1,10 @@
-# `data/` — extracted from the shipped game files
+# `data/`: from the retail game files
 
-**Generated. Do not hand-edit.** Every file here is read straight out of
-`GLOBAL/GLOBALB.BUN` and the track bundles of the retail game by the maintainer's
-extraction tools, so it is what the game actually ships rather than what anyone
-remembers it shipping. Only the fields the world reads are published.
+**Generated from the retail game files. Do not hand-edit.**
 
-A hand edit is overwritten by the next regeneration; report a wrong value as
-an issue instead.
-
-If a number here looks wrong, it is worth checking - but check it against the
-bundle, not against a wiki.
+- **Source**: `GLOBAL/GLOBALB.BUN` and the track bundles of the retail game.
+- **Fields**: only those the world reads.
+- **Wrong value**: open an issue.
 
 `visual_rating_bands.json` is read out of `SPEED2.EXE` instead: the table the game
 turns fitted visual points into its star rating with.
