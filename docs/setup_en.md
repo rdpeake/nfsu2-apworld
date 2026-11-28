@@ -103,7 +103,10 @@ Before the game window opens, a small login window appears.
 - **Play unmodified**: starts the game **without** the randomizer.
 - **Quit**: closes the game.
 
-Once the game runs, the window becomes a status panel; it can be hidden.
+Once the game runs, the window becomes a status panel, behind the game window:
+
+- **To see it**: Alt+Tab to "NFS Underground 2 Archipelago".
+- **Hide** or its close button: hides it until the game restarts. The game keeps running.
 
 ## 8. Start a new career
 
