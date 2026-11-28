@@ -464,6 +464,12 @@ def main(argv: list[str]) -> int:
     checks.ok(opts.perf_sanity == specs["perf_sanity"].default
               and opts.race_order == "full" and len(ignored) == 1,
               "an Archipelago-only value is held at its default and noted")
+    opts, notes = off.career_options({"drag_part_requirement": "0"})
+    listed = off.options_text().split("Archipelago only")[0]
+    checks.ok(not specs["drag_part_requirement"].offline
+              and opts.drag_part_requirement == specs["drag_part_requirement"].default
+              and len(notes) == 1 and "drag_part_requirement" not in listed,
+              "drag_part_requirement is Archipelago only: not listed offline, a value is held and noted")
     opts, notes = off.career_options({"pin_order_safe": "false"})
     checks.ok(opts.pin_order_safe is True and len(notes) == 1
               and not specs["pin_order_safe"].offline,

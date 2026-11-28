@@ -132,7 +132,7 @@ NOTES
   - If the Archipelago mod (scripts\\nfsu2_ap.asi) is installed, choose
     "Play unmodified" in its login window, or remove it.
 
-Full guide: docs/offline_en.md in the nfsu2-apworld repository.
+Full guide: https://github.com/rdpeake/nfsu2-apworld/blob/main/docs/offline_en.md
 """
 
 

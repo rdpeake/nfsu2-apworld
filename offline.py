@@ -74,6 +74,7 @@ AP_ONLY: dict[str, str] = {
     "perf_sanity": "turns performance parts into checks and items",
     "perf_progressive": "makes the part items progressive",
     "starting_races": "chooses the race unlocks held at the start",
+    "drag_part_requirement": "sets the part items logic expects before a drag race",
 }
 
 # The game starts the lowest-index race on a shared map pin, and offline there is no chooser.
@@ -377,7 +378,7 @@ def part_unlock_lines(plan, options: CareerOptions) -> list[str]:
     out += ["", f"cosmetics ({total} part level(s) changed):"]
     if options.cosmetics_shuffled:
         out.append("  every stage keeps enough visual-rating points within "
-                   "reach for the magazine covers and DVDs it requires.")
+                   "reach for its required DVD shoots.")
     out += sections if total else ["  as in the stock game"]
     return out
 
