@@ -24,6 +24,13 @@ The patch holds instructions, never game bytes.
 
 ## Known issues
 
+- **Hidden races can stall a seed**: with `hidden_races` set to `not_ap` (the
+  default) or `vanilla`, logic may expect a stage's hidden races toward its Race
+  Win checks. Use `hidden_races: unhidden`. Stuck? Find and win that stage's
+  hidden races (no map pin, no item needed).
+- **NFSU2Unlimiter car lot** (Unlimiter's own bug, also in vanilla careers):
+  cars unlocked after your first car lot visit are for sale only after a game
+  restart.
 - **Part purchase save-scum**: the check sends at once; quit without saving
   and the cash returns. Fix options (open an issue with your preference):
   - hold the check until the next save;

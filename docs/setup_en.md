@@ -47,7 +47,8 @@ The game-side mod is installed later, when you open a patch (step 6).
    `Players\Templates` in your Archipelago folder (**Browse Files** in the Launcher opens that folder).
 2. Copy the file to `Players\`, for example as `Players\YourName.yaml`.
 3. Edit the copy: set `name:` to your slot name (16 characters at most), and the options. Each option's comment says
-   what its values do; the [game page](<en_Need for Speed Underground 2.md>) explains the checks.
+   what its values do; the [game page](<en_Need for Speed Underground 2.md>) explains the checks. Set
+   `hidden_races: unhidden`: with the default `not_ap`, a seed can stall (see the README's known issues).
 4. Put the other players' yaml files in `Players\` too.
 5. In the Launcher, click **Generate**. A console window runs and ends with "Done. Enjoy. Total Time: ...".
 
