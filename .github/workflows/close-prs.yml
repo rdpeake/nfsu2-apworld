@@ -1,7 +1,8 @@
-name: Close pull requests
+name: Close pull requests that change data/
 on:
   pull_request_target:
     types: [opened, reopened]
+    paths: ['data/**']
 permissions:
   pull-requests: write
 jobs:
@@ -15,9 +16,8 @@ jobs:
               owner: context.repo.owner, repo: context.repo.repo,
               issue_number: context.issue.number,
               body: [
-                "Thanks for this - but pull requests are closed here. data/ is",
-                "generated, so a change there is overwritten by the next publish;",
-                "code changes are by arrangement.",
+                "Thanks for this - but data/ is generated, so a change there is",
+                "overwritten by the next publish.",
                 "",
                 "**Please open an issue instead.** Corrections are genuinely",
                 "wanted; see CONTRIBUTING.md for what makes a good one.",

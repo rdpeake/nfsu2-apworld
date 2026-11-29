@@ -1,8 +1,9 @@
 # Contributing
 
-**Please open an issue, not a pull request.** Pull requests are closed
-automatically: `data/` is generated. Code changes are welcome by arrangement:
-open an issue first so the shape can be agreed.
+- **Data**: `data/` is generated, so a pull request that changes it is closed
+  automatically. Report a data correction as an issue.
+- **Code**: pull requests are welcome. For anything larger than a small fix,
+  open an issue first so the shape can be agreed.
 
 A useful issue says:
 
